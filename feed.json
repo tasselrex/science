@@ -1,21 +1,341 @@
 {
-  "updatedAt": "2026-12-23T02:27:16.209564+00:00",
+  "updatedAt": "2026-12-23T10:12:55.714372+00:00",
   "items": [
     {
-      "title": "Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems",
-      "summary": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\u03b5\\le y\u2026",
+      "title": "Learning to Control Topological Correlations in Superconducting Neural Fields",
+      "summary": "We control vortex pairing in simulated multiterminal Josephson junction arrays while keeping the distribution of global coherence close to a prescribed target. A neural controller\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.36017v1",
-      "authors": "Don Li"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37745v1",
+      "authors": "A. Bar\u0131\u015f \u00d6zg\u00fcler"
     },
     {
-      "title": "Generalized bulk-entanglement correspondence in non-Hermitian chiral moir\u00e9 lattices",
-      "summary": "Recent studies of non-Hermitian systems have opened opportunities for exploring exotic topological phases with complex energy gaps and biorthogonal entanglement entropy. However,\u2026",
+      "title": "Testing the classicality of spin at particle colliders",
+      "summary": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncon\u2026",
       "source": "Quantum",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36134v1",
-      "authors": "Guo-Qing Zhang, Shi-Hai Dong, Dan-Wei Zhang"
+      "link": "https://arxiv.org/abs/2612.37750v1",
+      "authors": "Ida Asljung, Radoslaw Grabarczyk"
+    },
+    {
+      "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
+      "summary": "Dark matter (DM) around black holes can imprint promising environmental signatures in gravitational-wave (GW) signals. However, orbiting compact objects inject energy into this DM\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37658v1",
+      "authors": "Francesca Scarcella, Bradley J. Kavanagh"
+    },
+    {
+      "title": "The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect",
+      "summary": "Even though the spin Hall effect is an established means of generating spin currents, the conventional definition of spin current is not conserved. More recent formulations of a c\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37747v1",
+      "authors": "Diana Golovanova, Binghai Yan, Tobias Holder"
+    },
+    {
+      "title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
+      "summary": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37652v1",
+      "authors": "Dai-Wei Qu, Liyang Qiu, Luca Muscarella"
+    },
+    {
+      "title": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
+      "summary": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides o\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37741v1",
+      "authors": "Fei Yan, Andreas Weichselbaum, Lazar Kish"
+    },
+    {
+      "title": "A kink in the Orphan-Chenab stream constrains the past orbit of the LMC",
+      "summary": "The Orphan-Chenab (OC) stream is a poster child for the effect of the Large Magellanic Cloud (LMC) on structures in the Milky Way. In this work, we report the discovery of a previ\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37648v1",
+      "authors": "Denis Erkal, Sergey E. Koposov, Ting S. Li"
+    },
+    {
+      "title": "Economised open path integrals for nuclear momentum distributions",
+      "summary": "We extend the economised path integral approach to the calculation of quantum momentum distributions using open paths. The internal normal-mode frequencies of the open path are de\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37703v1",
+      "authors": "Hengtai Zheng, David Manolopoulos, Michele Ceriotti"
+    },
+    {
+      "title": "A witness of nonclassical information integration in artificial and living systems",
+      "summary": "A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their constituent part\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37608v1",
+      "authors": "Daniele Faccio"
+    },
+    {
+      "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+      "summary": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at m\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37740v1",
+      "authors": "Matthew Ding, Fangqi Dong, Qipeng Liu"
+    },
+    {
+      "title": "Measurement of elastohydrodynamic adhesion in normal lubrication",
+      "summary": "We present an experimental study of elastohydrodynamic adhesion between a rigid sphere and a soft substrate immersed in a viscous liquid. Using colloidal-probe atomic force micros\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37401v1",
+      "authors": "Shijie Cao, Abdelhamid Maali, Zaicheng Zhang"
+    },
+    {
+      "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
+      "summary": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and c\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37699v1",
+      "authors": "Adnan Armouti, Rajalakshmi Nandakumar"
+    },
+    {
+      "title": "Digital quantum simulation of thermal relaxation asymmetries and a quantum Otto engine on IBM quantum processors",
+      "summary": "However, digital quantum computers natively implement unitary gates, so simulating dissipative dynamics requires embedding non-unitary maps in a larger Hilbert space. Here we comb\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37588v1",
+      "authors": "Victoria Dordyay, Enrique Arroyo, Daniel Manzano"
+    },
+    {
+      "title": "Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination",
+      "summary": "Spatial entanglement provides a valuable resource for accessing high dimensional quantum correlations, with potential applications in quantum information processing and computing.\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37729v1",
+      "authors": "Michail Katidis, Santosh Kumar, Yuping Huang"
+    },
+    {
+      "title": "Coupled geometric quantum gravito-electromagnetic fluctuations in preinflation",
+      "summary": "We study coupled gravito-electromagnetic geometric fluctuations during preinflation in a geometric phase transition framework. In an extended Einstein--Hilbert action with boundar\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37376v1",
+      "authors": "Alan Sebasti\u00e1n Morales, Juan Ignacio Musmarra, Mauricio Bellini"
+    },
+    {
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37647v1",
+      "authors": "Dimitri Staufer, Meira Gilbert, Mareike Lisker"
+    },
+    {
+      "title": "Fast Machine Learning for Science: A Roadmap",
+      "summary": "The fast machine learning (ML) community has demonstrated that ML can operate within the real-time constraints of scientific experiments. This roadmap draws on 65 contributions to\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37467v1",
+      "authors": "Javier Duarte, Ryan Kastner, Thea Aarrestad"
+    },
+    {
+      "title": "Local determination of low-energy states and gap stability in quantum spin chains",
+      "summary": "Consider a quantum spin chain on $\\mathbb{Z}$ with a finite-range interaction $\u03a6_0$ of period $m$. Assume that $\u03c9_0$ is its only $m$-periodic ground state and that the GNS Hamilto\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37712v1",
+      "authors": "Stefan Teufel"
+    },
+    {
+      "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
+      "summary": "We study two successive stages of thermal inflation driven by two flatons, $S$ and $\u03c6$, both ending via first-order phase transitions, to dilute cosmological moduli and generate a\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37349v1",
+      "authors": "Hyukjung Kim, Heeseung Zoe"
+    },
+    {
+      "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
+      "summary": "Thin-film solid-state metal dealloying (SSMD) produces nanostructures through selective diffusion, but the processing conditions that govern their formation remain difficult to id\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37614v1",
+      "authors": "Cheng-Chu Chung, Ruipeng Li, Siyu Wu"
+    },
+    {
+      "title": "All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon",
+      "summary": "Dual-rail qubits encoded in superconducting cavities combine long lifetimes with photon loss that is detected as an erasure, an error that quantum error correction tolerates well.\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37395v1",
+      "authors": "Natan Karaev, Guy Shemesh-Fried, Naman Shhade"
+    },
+    {
+      "title": "Graph Isomorphism in Parameterized Quantum Polynomial Time",
+      "summary": "A longstanding question is whether graph isomorphism for $n$-vertex graphs of maximum degree $d$ admits a fixed-parameter tractable (FPT) algorithm. The best known classical algor\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37693v1",
+      "authors": "Srinivasan Arunachalam, Arkopal Dutt, Louis Schatzki"
+    },
+    {
+      "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+      "summary": "Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such flexibility remains challen\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37187v1",
+      "authors": "Zhengrong Ling, Jinzhao Yang, Tsz Ki Gao"
+    },
+    {
+      "title": "Ferroelectric hysteresis measurements: the good, the bad, the ugly",
+      "summary": "Ferroelectric materials have been studied for over a century and now form the active elements in a broad range of sensors, actuators and electronic devices. A large and vibrant co\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37576v1",
+      "authors": "Donald M. Evans, Julian B. Walker, Philipp Fahler-M\u00fcnzer"
+    },
+    {
+      "title": "$T_{\\mathrm{c}}$ from real space: first-principles electron-phonon superconductivity in FHI-aims",
+      "summary": "First-principles calculations of phonon-mediated superconductivity are well established in plane-wave DFPT and Wannier-interpolation workflows, but remain demanding for large, low\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37390v1",
+      "authors": "Connor L. Box, Pedro N. Ferreira, Eva Kogler"
+    },
+    {
+      "title": "Quantum Noise Locking an All-fiber Squeezer with a Laser Actuator",
+      "summary": "We demonstrate quantum noise locking of a squeezed light source in which the laser frequency serves as the phase actuator. An effective delay between the squeezed and local oscill\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37683v1",
+      "authors": "Hilma Karlsson, Chathura P. Bandutunga, Erik A. T. Svanberg"
+    },
+    {
+      "title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video",
+      "summary": "A single camera could let a performer control a remote humanoid without wearing a motion capture suit. Many systems convert the video into a reference, a sequence of poses for the\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37182v1",
+      "authors": "Zejian Kang, Xiangbo Wang, Xiangru Huang"
+    },
+    {
+      "title": "From Narrative to Scene: Translating Life Review Interviews into 3D Virtual Reality Design Specifications for VR Reminiscence Therapy for People with Dementia",
+      "summary": "Background: VR-based reminiscence therapy (VR-RT) shows promise across cognitive, psychological and identity-related outcomes for people with dementia (PwD), but repeatable method\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37514v1",
+      "authors": "Nicholas Quentin Smith, Christopher Bull, Vasilis Vlachokyriakos"
+    },
+    {
+      "title": "Superconducting GHZ states beyond 100 qubits without post-selection",
+      "summary": "Greenberger-Horne-Zeilinger states of more than 60 superconducting qubits have been certified only on post-selected shots. We prepare and certify them on the 120-qubit processor i\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37127v1",
+      "authors": "Paul Gauthier"
+    },
+    {
+      "title": "Quantum Fourier Transforms over Unitary Groups",
+      "summary": "Efficient implementations of the quantum Fourier transform are known almost exclusively for finite or abelian groups, yet most fundamental symmetry groups of physics, such as $SU(\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37677v1",
+      "authors": "Alexander Schmidhuber, Aram W. Harrow"
+    },
+    {
+      "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
+      "summary": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk avers\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37101v1",
+      "authors": "Jintao Li"
+    },
+    {
+      "title": "Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers",
+      "summary": "The dispersity index measures the breadth of a molecular weight distribution (MWD), but distributions of similar breadth can differ markedly in their shapes. We use self-consisten\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37498v1",
+      "authors": "Chi To Lai, Desiree Ayesha Harrison, An-Chang Shi"
+    },
+    {
+      "title": "Deterministically generating maximally entangled Dicke states and observing cooperatively accelerated multiphoton emission",
+      "summary": "Dicke states, where $N$ qubits equally share $n$ excitations, represent a paradigmatic type of multipartite entangled states. These states play a central role in understanding coo\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36866v1",
+      "authors": "Ri-Hua Zheng, Jia-Hao L\u00fc, Wen Ning"
+    },
+    {
+      "title": "Experimentally informed modeling of the ytterbium ${}^3\\text{P}_1$ and ${}^1\\text{P}_1$ states polarizability",
+      "summary": "Polarizabilities of excited electronic states are of fundamental importance in experiments based on optically trapped atoms. In particular, non-alkali atomic species display rich\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37663v1",
+      "authors": "Alessandro Muzi Falconi, Riccardo Panza, Sara Sbernardori"
+    },
+    {
+      "title": "Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
+      "summary": "Assigning plausible physical properties to 3D assets is essential for realistic simulation. Vision-language models (VLMs) can estimate material properties from appearance, but the\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36639v1",
+      "authors": "Ruiping Chen, Wang Zhao, Ying Shan"
+    },
+    {
+      "title": "Enhanced Odd Diffusion in Synthetic Antiferromagnets",
+      "summary": "Odd diffusion, characterized by an antisymmetric contribution to the diffusion tensor, has been studied in colloidal and biological systems, where its relative magnitude typically\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37476v1",
+      "authors": "Anton V. Hlushchenko, Erik Kalz, Mykhailo I. Bratchenko"
+    },
+    {
+      "title": "Fast Entanglement Spectroscopy Algorithm for Quantum Computers",
+      "summary": "Entanglement is a central diagnostic of quantum many-body states, but measuring it on quantum hardware is costly because it is a nonlinear function of the state. We introduce a fa\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36851v1",
+      "authors": "Yousef Mafi, Ali G. Moghaddam, Teemu Ojanen"
+    },
+    {
+      "title": "Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation",
+      "summary": "Quantum Krylov diagonalization (QKD) is a candidate for ground-state energy estimation on early fault-tolerant quantum computers, but suffers from an ill-conditioned generalized e\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37649v1",
+      "authors": "Alexandre Perrin, J\u00e9r\u00e9mie Messud, S\u00e9bastien Burdin"
+    },
+    {
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such\u2026",
+      "source": "Tribology",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36489v1",
+      "authors": "Jie Zhang"
+    },
+    {
+      "title": "Handedness-odd photoinjection from coherent phonon rotation in BaTiO$_3$",
+      "summary": "Imagine the same ions traversing their orbits forward and then backward: both motions visit the same atomic configurations. We show from first principles that, in ferroelectric Ba\u2026",
+      "source": "Materials science",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37475v1",
+      "authors": "C. Pereyra Huelmo, Marc E. Segovia, Ricardo Faccio"
+    },
+    {
+      "title": "Elasticity, plasticity, and spatial organization of charge order superstructures",
+      "summary": "Understanding charge order physics requires considering not only the origin of the charge modulation but also how it deforms, relaxes, and organizes in space. This review examines\u2026",
+      "source": "Superconductivity",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36777v1",
+      "authors": "Mengyu Gao, Yunong Wang, Zhenzhong Shi"
+    },
+    {
+      "title": "Palindromic Dirac Walks: Quantum Circuits for Atoms and Molecules",
+      "summary": "We show that Dirac quantum walks, which evolve spinors on a lattice in discrete steps, can simulate atoms and molecules in three dimensions, including their dynamics and their int\u2026",
+      "source": "Quantum",
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37606v1",
+      "authors": "Sven F. Kerstan, Niklas Hegemann"
     },
     {
       "title": "FEM simulations of large-strain viscoplastic flow and strain-induced phase transformation under high pressure in a dynamic rotational diamond anvil cell",
@@ -26,28 +346,28 @@
       "authors": "Aniket Singh, Achyut Dhar, Valery I. Levitas"
     },
     {
-      "title": "Stacking- and component-dependent origins of optical spin currents in a nickel telluride heterostructure",
-      "summary": "We study by first-principles calculations how Rashba states at an interface enter the optical spin response of the NiTe/NiTe$_2$ heterostructure, in which a monolayer with two Ni\u2026",
+      "title": "Design of a BaF-Plastic Phoswich Detector for the Characterization of Mixed Fields in Ion Beam Therapy",
+      "summary": "Mixed radiation fields arising from nuclear fragmentation in ion-beam therapy require detector systems capable of identifying a wide range of secondary particles to accurately cha\u2026",
       "source": "Materials science",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36144v1",
-      "authors": "Souren Adhikary, Tomoaki Kameda, Katsunori Wakabayashi"
+      "link": "https://arxiv.org/abs/2612.37447v1",
+      "authors": "Lara Dippel, Dzmitry Kazlou, Hans-Georg Zaunick"
     },
     {
-      "title": "Correlated offset charge jumps in Si/SiGe quantum dots",
-      "summary": "We report correlated jumps in the offset charges of closely spaced Si/SiGe quantum dots. We use a fiber optic feedthrough in a cryogenic refrigerator to apply laser pulses to the\u2026",
+      "title": "Odd-Frequency Cooper Pairs and Instability of Superconductivity",
+      "summary": "A uniform superconductor changes its thermal and electromagnetic properties under various potentials such as a magnetic field and external pressure. Such potentials induce pairing\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35757v1",
-      "authors": "Brighton X. Coe, M. A. Wolfe, Owen M. Eskandari"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36605v1",
+      "authors": "Tomoya Sano, Akihiro Sasaki, Yasuhiro Asano"
     },
     {
-      "title": "Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors",
-      "summary": "Hybrid continuous-discrete variable architectures can combine the large Hilbert space of an oscillator with the controllability of qubits, but protecting both components against t\u2026",
+      "title": "Quantum learning of multiqubit coherence with adaptive local measurements",
+      "summary": "We study a quantum learning task, certifying a property of an unknown state from measurements on its copies: how well can single-qubit measurements certify that $N$ qubits hold th\u2026",
       "source": "Quantum",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36114v1",
-      "authors": "Jia-Wen Yu, Yexiong Zeng, Ke-Xiong Yan"
+      "link": "https://arxiv.org/abs/2612.37583v1",
+      "authors": "Sinan Bugu"
     },
     {
       "title": "Friction Compensation for Improved Sensorless Force Estimation in dVRK-Si",
@@ -58,28 +378,28 @@
       "authors": "Hao Yang, Jie Ying Wu"
     },
     {
-      "title": "Modified-Exponential \"Optimal Waveforms\" (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem",
-      "summary": "We introduce a new large-amplitude shear rheometry technique to mimic a true steady planar extensional flow in time by modifying the waveform known as Exponential Shear. This new\u2026",
+      "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+      "summary": "In LOGOS v1, we introduced an autoregressive scientific modeling paradigm based on a unified scientific grammar, achieving cross-domain generation within a shared discrete space a\u2026",
       "source": "Materials science",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36138v1",
-      "authors": "Zhaofeng Peng, Clara Middleton, Sai Srivatsa Kumar Ganugapati"
+      "link": "https://arxiv.org/abs/2612.37338v1",
+      "authors": "Yurou Liu, Mingyang Li, Kun Fu"
     },
     {
-      "title": "Electronic Correlations and $d$-Wave Superconductivity in La$_6$Ni$_5$O$_{12}$",
-      "summary": "The discovery of bulk superconductivity at ambient pressure in the five-layer nickelate La$_6$Ni$_5$O$_{12}$ opens a new route to studying superconductivity in square-planar nicke\u2026",
+      "title": "Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations",
+      "summary": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC). However, the relatively long measurement durations on superconducting processors can\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35699v1",
-      "authors": "Yue Liu, Changming Yue, Haoyu Hu"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36532v1",
+      "authors": "Pei-Hao Liou, Hsin-Yu Yao, Ching-Yi Lai"
     },
     {
-      "title": "Decoherence Turns Logarithmic Regret into Square-Root Regret in Online Quantum Control",
-      "summary": "Online learning of quantum states charges a learner for the measurements it makes on a static state. We extend this setting to the online control of a quantum system. In every rou\u2026",
+      "title": "Single-shot universal computation with high-rate codes in the gigaquop regime",
+      "summary": "Quantum error correction is required for large-scale computation but comes with substantial overheads in both space and time. High-rate quantum low-density parity-check (qLDPC) co\u2026",
       "source": "Quantum",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36079v1",
-      "authors": "Deming Yuan, Guodong Shi"
+      "link": "https://arxiv.org/abs/2612.37575v1",
+      "authors": "Ian Gill, Muzhou Ma, Hsin-Yuan Huang"
     },
     {
       "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
@@ -90,28 +410,28 @@
       "authors": "Shihe Zhou, Yichao Zhong, Haoguang Mai"
     },
     {
-      "title": "Inverting Heat with a Physics-Driven Residual RNN: Bayesian Estimation via RML",
-      "summary": "Inverse heat conduction problems (IHCPs) estimate unknown boundary conditions or material properties from noisy temperature measurements. Bayesian inference quantifies the uncerta\u2026",
+      "title": "Long-distance secure communication in a peer-to-peer network integrating heterogeneous QKD links and DSKE",
+      "summary": "Quantum key distribution is information-theoretically secure, but its rates fall sharply with distance; symmetric pre-shared key schemes have no distance limit but are hard to dis\u2026",
       "source": "Materials science",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36084v1",
-      "authors": "J. Nagoor Kani"
+      "link": "https://arxiv.org/abs/2612.37332v1",
+      "authors": "Jacob Johannsson, Reem Mandil, Taleen Abraham"
     },
     {
-      "title": "Monopole-Higgs phase in a $2$d semi-Abelian Cardy--Rabinovici model on the modified Villain lattice",
-      "summary": "The Wilson--'t~Hooft classification characterizes the $(3+1)$d gapped phases based on the $1$-form symmetry. According to it, some $SU(4)$ gauge theories with adjoint matters shou\u2026",
+      "title": "What Do Eliashberg Spectral Moments Determine? Critical Temperatures and Low-Energy Matsubara Gap Ratios in Strong-Coupling Superconductors",
+      "summary": "Eliashberg moments $\u03bb$, $\u03c9_{\\log}$, and $\\bar\u03c9_2$ are standard $T_{\\mathrm{c}}$ inputs. We ask how far $T_{\\mathrm{c}}$ and the Matsubara gap ratio $R_{0.2}=2\u0394(i\u03c0k_B\\,0.2T_{\\mathr\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35678v1",
-      "authors": "Nagare Katayama, Yui Hayashi, Yuya Tanizaki"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36524v1",
+      "authors": "Lanxuan Liang, Wei Li"
     },
     {
-      "title": "QCeNN-Laya: Routing, Sampling, and Noise in Fixed Householder Circuits for Typed Decisions",
-      "summary": "A small quantum register can encode many labels, but register width alone reveals little about predictive accuracy or implementation cost. This study evaluates fixed Householder c\u2026",
+      "title": "Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation",
+      "summary": "Design of high-performance catalysts requires accurate modeling of complex catalytic behavior at an atomic level, which remains challenging for traditional classical methods like\u2026",
       "source": "Quantum",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36062v1",
-      "authors": "Vahid Tavakkoli, Kabeh Mohsenzadegan, Kyandoghere Kyamakya"
+      "link": "https://arxiv.org/abs/2612.37572v1",
+      "authors": "Christopher Lamb, Tianyou Mou, Layla Hormozi"
     },
     {
       "title": "Feasibility-guided inverse design of pressure-tunable interlocking structures using random forest",
@@ -122,28 +442,28 @@
       "authors": "Jiawen Xu, Guohui Wang, Run Lin"
     },
     {
-      "title": "Terahertz-driven Nonequilibrium Dynamics of Ferromagnetism in the Magnetic Weyl Semimetal Co$_3$Sn$_2$S$_2$",
-      "summary": "Ferromagnetic Weyl semimetals provide a promising platform for controlling topological electronic properties through magnetization. Understanding their nonequilibrium magnetic dyn\u2026",
+      "title": "Reusing Stochastic Models: Path Experts, Their Interaction, and Competing Instantons",
+      "summary": "Many stochastic systems come with several models of the same random dynamics, each built for a different purpose: a reduced model of one part of a molecular complex, a camera that\u2026",
       "source": "Materials science",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36053v1",
-      "authors": "Katharine Moncrieffe, Rishi Bhandia, Yuichi Saito"
+      "link": "https://arxiv.org/abs/2612.37301v1",
+      "authors": "Michael Chertkov"
     },
     {
-      "title": "Symmetry-dependent nonlinear optical response of altermagnetic superconductors",
-      "summary": "Altermagnetism combines momentum-dependent spin splitting with zero net magnetization, providing a unique setting for superconductivity. However, its influence on condensate dynam\u2026",
+      "title": "Reentrant Superconductivity and Supercurrent Rectification in a Focused-Ion-Beam-Fabricated Tungsten Island-Platinum Hybrid Structure",
+      "summary": "Nonreciprocal superconducting transport offers opportunities for developing superconducting rectifiers and low-dissipation superconducting electronics. However, the relationship b\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35673v1",
-      "authors": "Debamalya Dutta, Sudeep Kumar Ghosh, Abhisek Samanta"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36441v1",
+      "authors": "Dong-Xia Qu, Jenny Zhou, Nick E. Teslich"
     },
     {
-      "title": "Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates",
-      "summary": "Trotterization approximates molecular time evolution by applying Hamiltonian-term exponentials in sequence. Because these terms generally do not commute, choosing a better orderin\u2026",
+      "title": "Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems",
+      "summary": "Resonances of open chaotic systems are the complex eigenvalues of a non-Hermitian effective Hamiltonian. Nevertheless, their spectral statistics are often analyzed using only the\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.36032v1",
-      "authors": "Shamminuj Aktar, Alexander J. White, Abhijith Jayakumar"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37557v1",
+      "authors": "Afshin Akhshani, Ma\u0142gorzata Bia\u0142ous, Leszek Sirko"
     },
     {
       "title": "Bubble Wall Dynamics and Gravitational Wave Signals in Extended Scalar Sectors",
@@ -154,28 +474,28 @@
       "authors": "Rafael Boto, Carlo Branchina, Stefania De Curtis"
     },
     {
-      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-      "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). W\u2026",
+      "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+      "summary": "Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Her\u2026",
       "source": "Materials science",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36047v1",
-      "authors": "Hugo Moison, Liam Smyth, Stephen Kerr"
+      "link": "https://arxiv.org/abs/2612.37287v1",
+      "authors": "Ye Wen, Daniel Schwalbe-Koda"
     },
     {
-      "title": "Superconductivity and antiferromagnetism in Hubbard clusters with a twist: Results from the momentum-mixing Hatsugai-Kohmoto Model",
-      "summary": "We investigate the phase diagram of the momentum-mixing Hatsugai-Kohmoto (MMHK) model with an additional pairing term. The MMHK model mixing $n$ momenta is unitarily equivalent to\u2026",
+      "title": "Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems",
+      "summary": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\u03b5\\le y\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35599v1",
-      "authors": "Guilherme Botelho, Valentin Cr\u00e9pel"
+      "link": "https://arxiv.org/abs/2612.36017v1",
+      "authors": "Don Li"
     },
     {
-      "title": "Ergodicity and quantum resources in the compact Abelian Higgs model",
-      "summary": "Quantum ergodicity and its breaking are properties displayed by quantum many-body systems typically with some type of kinetic constraint. However, models like the compact Abelian\u2026",
+      "title": "The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions",
+      "summary": "We show that a one-dimensional quantum spin chain with rapidly decaying interactions can undergo a thermal phase transition even when its Gibbs state is unique, its free-energy de\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35996v1",
-      "authors": "Zane Ozzello"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37553v1",
+      "authors": "\u00c1ngela Capel, \u00c1lvaro M. Alhambra, David P\u00e9rez-Garc\u00eda"
     },
     {
       "title": "Quantum and inertial origins of isotope fractionation in ion channels",
@@ -186,28 +506,28 @@
       "authors": "Gad Frenkel, Yuval Ben-Abu"
     },
     {
-      "title": "All-optical probing of topological charge in Weyl and multi-Weyl semimetals",
-      "summary": "Weyl and multi-Weyl semimetals provide a natural platform for addressing a fundamental question in topological quantum matter: can the topological charge of a Weyl node be extract\u2026",
+      "title": "Geometric folding, a finite renormalization scheme, and six-loop critical exponents of the three-dimensional Ising model",
+      "summary": "We propose a geometric prescription for finite renormalization of the short-range Ising field theory. We express its generating functional using reflection folding, derive its dia\u2026",
       "source": "Materials science",
       "date": "2026-12-22",
-      "link": "https://arxiv.org/abs/2612.36038v1",
-      "authors": "Josu\u00e9 Gonz\u00e1lez, Victor Bernal, Daniela Vargas"
+      "link": "https://arxiv.org/abs/2612.37261v1",
+      "authors": "R. Ferreira, P. R. S. Carvalho"
     },
     {
-      "title": "Poisoning Across the Gap in Gap-Engineered Transmons",
-      "summary": "Josephson junctions in superconducting qubits are commonly modeled as collections of weakly transmitting conduction channels. Recent spectroscopy experiments have challenged this\u2026",
+      "title": "Correlated offset charge jumps in Si/SiGe quantum dots",
+      "summary": "We report correlated jumps in the offset charges of closely spaced Si/SiGe quantum dots. We use a fiber optic feedthrough in a cryogenic refrigerator to apply laser pulses to the\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35595v1",
-      "authors": "Keiran Lewellen, Haoyu Guo, Debanjan Chowdhury"
+      "link": "https://arxiv.org/abs/2612.35757v1",
+      "authors": "Brighton X. Coe, M. A. Wolfe, Owen M. Eskandari"
     },
     {
-      "title": "Quantum spin squeezing and signal amplification with a single spin qudit",
-      "summary": "Spin squeezing was conceived to generate many-body entangled states and achieve metrological precision beyond the standard quantum limit. However, implementing it in spin ensemble\u2026",
+      "title": "Light-shift-induced rapid near-ground-state cooling of an atom in an optical cavity",
+      "summary": "Quantum technologies based on neutral atoms coupled to optical cavities require efficient cooling and precise positioning of individual atoms within the cavity mode. However, cool\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35974v1",
-      "authors": "Benjamin Wilhelm, Anders Kringh\u00f8j, Martin Nurizzo"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37533v1",
+      "authors": "Matthias Seubert, Stephan Welte, Lukas Hartung"
     },
     {
       "title": "Holographic warm inflation: an explicit model and its confrontation with the CMB",
@@ -218,28 +538,28 @@
       "authors": "Rudnei O. Ramos"
     },
     {
-      "title": "Properties of Ultradilute Li$^{+}$ in Glassy Quartz from beta-detected NMR",
-      "summary": "We report new measurements of implanted $^{8}$Li$^{+}$ $\u03b2$-NMR in high purity vitreous SiO$_{2}$ and make a detailed comparison to crystalline $\u03b1$-quartz. The NMR lines are wide,\u2026",
+      "title": "A network-based framework for inclusion-driven mechanical strengthening in particulate gels",
+      "summary": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material. In particulate gels, however, attractive inclusions can either stiffen or soften t\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.36026v1",
-      "authors": "W. A. MacFarlane, V. L. Karner, S. L. Spencer"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37257v1",
+      "authors": "Robert A. Campbell, Ziye Zhuang, Ali Mohraz"
     },
     {
-      "title": "Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure",
-      "summary": "The association between the spatial topology of the charge distribution of interstitial anionic electrons (IAEs) in electride superconductors and electron-phonon coupling (EPC) st\u2026",
+      "title": "Electronic Correlations and $d$-Wave Superconductivity in La$_6$Ni$_5$O$_{12}$",
+      "summary": "The discovery of bulk superconductivity at ambient pressure in the five-layer nickelate La$_6$Ni$_5$O$_{12}$ opens a new route to studying superconductivity in square-planar nicke\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35383v1",
-      "authors": "Qiuzaicheng Tian, Wei Nong, Kostya S. Novoselov"
+      "link": "https://arxiv.org/abs/2612.35699v1",
+      "authors": "Yue Liu, Changming Yue, Haoyu Hu"
     },
     {
-      "title": "Near-Heisenberg-limited sensing with two-axis counter-twisting in a single trapped-ion qudit",
-      "summary": "Spin squeezing enables atomic sensors to surpass the standard quantum limit, but its generation must compete with decoherence. In trapped-ion qubits, squeezing typically relies on\u2026",
+      "title": "No Action at a Distance in Everettian Quantum Mechanics: A Reply to Norsen",
+      "summary": "In \"Snakes on a Hyper-Plane: Dynamical and Ontological Locality in Everettian Quantum Mechanics\" (2026), Travis Norsen argues that an analysis of non-local \"beables\" (such as join\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35973v1",
-      "authors": "Evan R. Ritchie, Juan C. Zu\u00f1iga Castro, Yicheng Zhang"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37512v1",
+      "authors": "Lev Vaidman"
     },
     {
       "title": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
@@ -250,28 +570,28 @@
       "authors": "Joel Janek Dabrowski, Harry Bowman, Reena Kapoor"
     },
     {
-      "title": "Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks",
-      "summary": "Nanosheet-based materials have attracted increasing interest for thermal management applications owing to their highly anisotropic heat transport properties. However, disentanglin\u2026",
+      "title": "Competing Double-Q Orders in a Frustrated Tetragonal Antiferromagnet EuGa$_2$Al$_2$",
+      "summary": "Complex noncollinear magnetic textures offer promising opportunities for next-generation spintronics, where stabilization and control of distinct magnetic states are essential. He\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.36021v1",
-      "authors": "Simon Freund, Ingmar Pietsch, Durgesh Karajgaonkar"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37230v1",
+      "authors": "Victor Ukleev, Oleg I. Utesov, Kevin Allen"
     },
     {
-      "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
-      "summary": "Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PD\u2026",
+      "title": "Monopole-Higgs phase in a $2$d semi-Abelian Cardy--Rabinovici model on the modified Villain lattice",
+      "summary": "The Wilson--'t~Hooft classification characterizes the $(3+1)$d gapped phases based on the $1$-form symmetry. According to it, some $SU(4)$ gauge theories with adjoint matters shou\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35380v1",
-      "authors": "Tom\u00e1\u0161 Bezd\u011bk, Tobias K\u00f6ppl, Barbara Wohlmuth"
+      "link": "https://arxiv.org/abs/2612.35678v1",
+      "authors": "Nagare Katayama, Yui Hayashi, Yuya Tanizaki"
     },
     {
-      "title": "Quantum Magic in Integrable Quantum Field Theories",
-      "summary": "Quantum magic provides a complementary perspective on the spectral structure of massive quantum field theories. We investigate the universal finite-size behaviour of the ground-st\u2026",
+      "title": "On the quantum complexity of free fermions in disguise",
+      "summary": "Fendley's open \\emph{free-fermions-in-disguise} (FFD) spin chain has an exact free-fermion spectrum despite having no local Jordan--Wigner representation, raising the question of\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35971v1",
-      "authors": "M. A. Rajabpour"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37507v1",
+      "authors": "Bal\u00e1zs Pozsgay"
     },
     {
       "title": "A Soft Mechanochromic Hydrogel Sensor for Space- and Time-Resolved Pressure Measurements",
@@ -282,28 +602,28 @@
       "authors": "Matteo Milani, Milena Lama, Natan Janke"
     },
     {
-      "title": "Role of Size and Shape in Reversal of Single Permanent Magnetic Particles",
-      "summary": "To provide a fundamental basis for designing magnetic particles across applications, we present a micromagnetic study of their coercive field and magnetization reversal. We simula\u2026",
+      "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+      "summary": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and tha\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35991v1",
-      "authors": "Juliana Lisik, Afan Terko, Thomas Schrefl"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37228v1",
+      "authors": "Ziyi Liu, Bingrui Gong, Yizao Tang"
     },
     {
-      "title": "Orbital hybridization, electron--phonon coupling and magnetic excitations in trilayer nickelates",
-      "summary": "In Ruddlesden--Popper nickelates, rare-earth substitution changes the superconducting transition temperature. To examine how the underlying magnetic and electronic correlations ev\u2026",
+      "title": "Symmetry-dependent nonlinear optical response of altermagnetic superconductors",
+      "summary": "Altermagnetism combines momentum-dependent spin splitting with zero net magnetization, providing a unique setting for superconductivity. However, its influence on condensate dynam\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35323v1",
-      "authors": "Ying Chan, Yuehong Li, Sze Tung Li"
+      "link": "https://arxiv.org/abs/2612.35673v1",
+      "authors": "Debamalya Dutta, Sudeep Kumar Ghosh, Abhisek Samanta"
     },
     {
-      "title": "Enhancing ballistic spreading and coin-position entanglement in quantum walks with symmetric phase defects",
-      "summary": "Spatial inhomogeneities in quantum walks can induce localization and suppress spreading and coin-position entanglement. Here we show that two identical static phase defects, place\u2026",
+      "title": "Identifying and correcting finite-pulse-time errors in trapped-ion entangling gates via SPELL",
+      "summary": "Progress in quantum computing requires understanding the mechanisms that limit gate performance, devising schemes to suppress them, and validating them experimentally. Here, we de\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35956v1",
-      "authors": "Patrick J. de L. Barbosa, Rafael Vieira, Edgard P. M. Amorim"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37503v1",
+      "authors": "Daniel Cohen, Michael Fromm, Theeraphot Sriarunothai"
     },
     {
       "title": "Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation",
@@ -314,28 +634,28 @@
       "authors": "Constant Roux, Mathias Gatineau, Vincent Bonnet"
     },
     {
-      "title": "Tensor Train Transport Sweeps for Implicit Multigroup Thermal Radiation Transport",
-      "summary": "Deterministic multigroup thermal radiation transport (TRT) simulations require substantial memory to store the high-dimensional angular intensity. We develop an implicit multigrou\u2026",
+      "title": "Single-particle energy renormalization limits coupled-cluster theory for metals",
+      "summary": "Ring summation and renormalizing single-particle energies are two ways to avoid the infrared divergence of finite-order perturbation theory in metals, both of which are present in\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35990v1",
-      "authors": "Ben S. Southworth, Steven Walton, Pierson Guthrey"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37226v1",
+      "authors": "Meng-Fu Chen, Joonho Lee"
     },
     {
-      "title": "Effects of one-dimensional sinusoidal surface corrugation on electron--phonon pairing in superconducting metal films",
-      "summary": "We investigate geometric control of electron--phonon pairing in superconducting metal slabs with a sinusoidally corrugated free surface. We calculate vector elastic Bloch modes an\u2026",
+      "title": "Superconductivity and antiferromagnetism in Hubbard clusters with a twist: Results from the momentum-mixing Hatsugai-Kohmoto Model",
+      "summary": "We investigate the phase diagram of the momentum-mixing Hatsugai-Kohmoto (MMHK) model with an additional pairing term. The MMHK model mixing $n$ momenta is unitarily equivalent to\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35159v1",
-      "authors": "Vassilios Yannopapas"
+      "link": "https://arxiv.org/abs/2612.35599v1",
+      "authors": "Guilherme Botelho, Valentin Cr\u00e9pel"
     },
     {
-      "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
-      "summary": "Regev's quantum reduction has proved to be a fundamental quantum algorithm in cryptography, but also in quantum computing. This reduction demonstrated that Learning With Errors (L\u2026",
+      "title": "Beyond reverse coherent information in thermal-loss channels",
+      "summary": "For a pure-loss channel, the two-way quantum capacity equals the reverse coherent information (RCI). We prove that every thermal attenuator with positive noise below the entanglem\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35946v1",
-      "authors": "Thomas Debris-Alazard, Maxence Jauberty"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37471v1",
+      "authors": "Matthew Barber, Stefano Pirandola"
     },
     {
       "title": "Integrability of Dirac structures in Nonequilibrium Thermodynamics: simple systems",
@@ -346,28 +666,28 @@
       "authors": "Fran\u00e7ois Gay-Balmaz, Zohreh Ravanpak, Hiroaki Yoshimura"
     },
     {
-      "title": "Monolithic Photonic Integration of BaTiO$_3$-on-Insulator by Hybrid Molecular-Beam Epitaxy",
-      "summary": "Chip-scale electro-optic (EO) devices underpin a wide range of classical and quantum communication technologies. Thin-film barium titanate (BaTiO$_3$) promises to extend the reach\u2026",
+      "title": "Deterministic multiferroics via Higgs-like trilinear coupling",
+      "summary": "In multiferroics, deterministically reversing spins with electric fields or strain, and vice versa, requires locking the relative signs of magnetization and real-space ferroic ord\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35976v1",
-      "authors": "Chaoshen Zhang, \u2020 Temazulu S. Zulu, \u2020 Aaron M. Day"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37180v1",
+      "authors": "Jiawei Huang, Yifan Gao, Fei Yang"
     },
     {
-      "title": "Long-Range Propagation and Anomalous Transport of Chiral Edge Modes in Kagome Metals",
-      "summary": "Understanding how chiral edge states emerge and propagate over long distances in metals is a fundamental challenge in quantum transport. Here we uncover switchable, spectrally iso\u2026",
+      "title": "Poisoning Across the Gap in Gap-Engineered Transmons",
+      "summary": "Josephson junctions in superconducting qubits are commonly modeled as collections of weakly transmitting conduction channels. Recent spectroscopy experiments have challenged this\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35044v1",
-      "authors": "Seigo Nakazawa, Yuma Murata, Youichi Yamakawa"
+      "link": "https://arxiv.org/abs/2612.35595v1",
+      "authors": "Keiran Lewellen, Haoyu Guo, Debanjan Chowdhury"
     },
     {
-      "title": "Gravity as a side channel in quantum key distribution",
-      "summary": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen by the sender, Alice. Yet quantum state prep\u2026",
+      "title": "The decoherence cost of optical forces",
+      "summary": "Light scattered from mechanical objects carries away momentum as well as information about their configuration. Both of these flows are encoded in the classical scattering matrix\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35934v1",
-      "authors": "Moustafa Ismail, David Mattingly"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37470v1",
+      "authors": "Jakob H\u00fcpfl, Stefan Rotter, Benjamin A. Stickler"
     },
     {
       "title": "Diffusion via the Boltzmann-BGK Moment Hierarchy",
@@ -378,28 +698,28 @@
       "authors": "Nima Iranmanesh, Carlos E. Colosqui"
     },
     {
-      "title": "What Gets Taught? An Exploration of Astronomy Content and Curriculum Development in Rural High Schools",
-      "summary": "K--12 astronomy education in the United States has long been characterized by fragmentation: limited instructional time, inconsistent curricular guidance, and outdated or inaccura\u2026",
+      "title": "From photonic crystal to differential geometry: metric-free discrete electrodynamics of a cylindrical fiber Bragg grating",
+      "summary": "We discuss the geometric formulation of a cylindrical fiber Bragg grating in terms of the exterior algebra. First we write Maxwell equations in the premetric form and express the\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35954v1",
-      "authors": "Spencer Wilken, Hamideh Talafian, Leslie W. Looney"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37159v1",
+      "authors": "G\u00f6kay G\u00f6kcan, Hasan O\u011fuz, Ertan K\u00f6k"
     },
     {
-      "title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization",
-      "summary": "A two-qubit mixer can preserve the span of three allowed labels yet disturb the prepared state when the cost phase is zero. Eigenstate-aligned constraint-typed (EACT) compilation\u2026",
+      "title": "Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure",
+      "summary": "The association between the spatial topology of the charge distribution of interstitial anionic electrons (IAEs) in electride superconductors and electron-phonon coupling (EPC) st\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35036v1",
-      "authors": "Chia-Ho Ou"
+      "link": "https://arxiv.org/abs/2612.35383v1",
+      "authors": "Qiuzaicheng Tian, Wei Nong, Kostya S. Novoselov"
     },
     {
-      "title": "Incidence Kernels and Flat Bands on Edge-Decorated Graphs",
-      "summary": "We show that the eigenspaces at the Dirichlet eigenvalues of reflection-symmetric Jacobi cells on infinite connected graphs of bounded degree are independent of the self-adjoint o\u2026",
+      "title": "Exact distances of bivariate bicycle codes on large tori",
+      "summary": "Bivariate bicycle (BB) codes are a popular family of quantum low-density parity-check (qLDPC) codes. They are translationally invariant CSS codes on a two-dimensional lattice with\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35895v1",
-      "authors": "Moises Gomez Solis"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37460v1",
+      "authors": "Vincent Steffan, Shin Ho Choe"
     },
     {
       "title": "Blinking can mimic light-induced slowing of carbon nanotubes in water",
@@ -410,28 +730,28 @@
       "authors": "Qi Pan, Yining Gan, Steve Granick"
     },
     {
-      "title": "Geometric Deep Learning for Molecular Modelling and Design",
-      "summary": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of c\u2026",
+      "title": "Heralded Spontaneous Raman Spectroscopy",
+      "summary": "Spontaneous Raman spectroscopy is a label-free and minimally-invasive modality of optical microscopy for the molecular fingerprinting and chemical analysis of materials. The stren\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35952v1",
-      "authors": "Chaitanya K. Joshi"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37132v1",
+      "authors": "Andrew A. Voitiv, Hilton B. de Aguiar"
     },
     {
-      "title": "Which Local Measurements Make Unseen Compositions Predictable?",
-      "summary": "Learning systems are often trained on the parts of a system and then asked about the whole. For quantum systems this can fail: a model can reproduce every measurement taken on two\u2026",
+      "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
+      "summary": "Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PD\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34942v1",
-      "authors": "Andrea Gasparini, Diego Iacopetta"
+      "link": "https://arxiv.org/abs/2612.35380v2",
+      "authors": "Tom\u00e1\u0161 Bezd\u011bk, Tobias K\u00f6ppl, Barbara Wohlmuth"
     },
     {
-      "title": "Achieving coherent information rates for Gaussian-dilatable channels through Gottesman-Kitaev-Preskill codes",
-      "summary": "We show that Gottesman-Kitaev-Preskill (GKP) codes attain the positive part of the infinite-energy coherent information of a thermal state for single-mode Gaussian-dilatable chann\u2026",
+      "title": "Probing Gerbe Topology through Third-Order Current Injection in Four Dimensions",
+      "summary": "We show that third-order coherent current injection provides a direct probe of gerbe topology via a geometric channel requiring at least four independent parameter dimensions. Int\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35859v1",
-      "authors": "Guo Zheng, Liang Jiang"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37437v1",
+      "authors": "Yan-Qing Zhu, Giandomenico Palumbo"
     },
     {
       "title": "Large compression of elastomers between frictional surfaces: A reduced-order model and inverse characterization",
@@ -442,28 +762,28 @@
       "authors": "Bibekananda Datta, Sushan Nakarmi, Jeffery A. Leiding"
     },
     {
-      "title": "GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching",
-      "summary": "Online batch selection reduces LLM training cost by replacing a candidate batch with a smaller informative subset. Existing selection methods often rely on held-out validation dat\u2026",
+      "title": "From Octahedra to Tetrahedra: Navigating the Phase Space of ABI$_4$ Iodides Toward an Ultrathin CuBiI$_4$ Absorber",
+      "summary": "Cation disorder in ternary metal halides complicates the determination of their crystal structures and obscures the relationship between composition, coordination chemistry, and o\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35943v1",
-      "authors": "Reza Vafaee, Usman A. Khan"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37058v1",
+      "authors": "Christos Tyrpenou, Mika\u00ebl Kepenekian, George Volonakis"
     },
     {
-      "title": "Multigap superconductivity and direct Rashba in proximitized Ge",
-      "summary": "Germanium based super-semi structures for quantum computation has gained attention for its silicon and CMOS compatibility, its large hole mobilities, and the ability to induce a h\u2026",
+      "title": "Orbital hybridization, electron--phonon coupling and magnetic excitations in trilayer nickelates",
+      "summary": "In Ruddlesden--Popper nickelates, rare-earth substitution changes the superconducting transition temperature. To examine how the underlying magnetic and electronic correlations ev\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34921v1",
-      "authors": "Florinda Vi\u00f1as Bostr\u00f6m, Karsten Flensberg"
+      "link": "https://arxiv.org/abs/2612.35323v1",
+      "authors": "Ying Chan, Yuehong Li, Sze Tung Li"
     },
     {
-      "title": "Sparse positive maps on qudits: higher positivity, exact decomposability boundaries,and PPT edge states",
-      "summary": "Positive but not completely positive maps provide a dual description of bipartite entanglement, while indecomposable and atomic maps detect, respectively, PPT entanglement and its\u2026",
+      "title": "Exponentially relaxing systems with single Ruelle-Pollicott resonance",
+      "summary": "We study unitary propagators for which correlations decay exponentially and one has a single Ruelle-Pollicott resonance. While correlations can be computed explicitly by construct\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35854v1",
-      "authors": "Davide Poderini, Fabio Benatti, Chiara Macchiavello"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37422v1",
+      "authors": "Marko Znidaric"
     },
     {
       "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
@@ -474,28 +794,28 @@
       "authors": "Mohsen Kaboli"
     },
     {
-      "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers",
-      "summary": "Graph transformers (GTs) have emerged as a promising graph neural network approach to learn from graph data. GTs allow nodes to attend directly to other nodes, and have improved t\u2026",
+      "title": "What is the best density functional for adsorption? Assessment on CADS36",
+      "summary": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and disp\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35924v1",
-      "authors": "Cunyang Wei, Abhinav Bhatele"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37047v1",
+      "authors": "Giaan Kler-Young, Flaviano Della Pia, Timo Lebeda"
     },
     {
-      "title": "Electronic evidence for intrinsic topological pairing in spin-triplet superconductor K2Cr3As3",
-      "summary": "Achieving intrinsic topological superconductivity is a fundamental challenge. The spin-triplet superconductor K2Cr3As3 has been proposed to realize intrinsic topological pairing h\u2026",
+      "title": "Effects of one-dimensional sinusoidal surface corrugation on electron--phonon pairing in superconducting metal films",
+      "summary": "We investigate geometric control of electron--phonon pairing in superconducting metal slabs with a sinusoidally corrugated free surface. We calculate vector elastic Bloch modes an\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34902v1",
-      "authors": "Chao Yan, Xiao-Yu Yan, Jing Li"
+      "link": "https://arxiv.org/abs/2612.35159v1",
+      "authors": "Vassilios Yannopapas"
     },
     {
-      "title": "Two Inequivalent Dimensions of Quantum Steering: Maximal Separation and Interior Structure",
-      "summary": "Two operational tasks assign different entanglement dimensions to steering: activating steering with a fixed measurement device, and reproducing a specified assemblage when the re\u2026",
+      "title": "Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet",
+      "summary": "Electron spin states confined in semiconductor quantum dots constitute a promising physical platform for the realization of a scalable, universal quantum computing architecture. I\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35833v1",
-      "authors": "Adam Rutkowski"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37412v1",
+      "authors": "Sudipto Das, Domonkos Svastits, Aritra Sen"
     },
     {
       "title": "Reduced Reservoir Theory for Bose-Einstein Condensates and Vortex Mutual Friction",
@@ -506,28 +826,28 @@
       "authors": "Nils A. Krause, Ashton S. Bradley"
     },
     {
-      "title": "From snapshots to monitoring: jet after jet turns filament oscillations into a repeatable seismological probe",
-      "summary": "Filament seismology usually infers a filament's magnetic structure from a single oscillation at one epoch. Here we show that repeated coronal jets can turn it into a monitoring pr\u2026",
+      "title": "Magnetic Field-Dependent Ultrafast Control of an Antiferromagnet",
+      "summary": "Antiferromagnets (AFMs) promise fast, stable, and energy-efficient spintronic devices, but their lack of a net magnetic moment complicates spin manipulation and readout. New route\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35893v1",
-      "authors": "Song Tan, Alexander Warmuth, Yuandeng Shen"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37046v1",
+      "authors": "A. Arora, Y. W. Windsor, S. -Eun Lee"
     },
     {
-      "title": "Recombination of non-equilibrium quasiparticles in disordered superconductors",
-      "summary": "Disordered superconductors promise to improve superconducting microwave circuits, such as qubits and radiation detectors, but typically show an unexplained excess microwave loss.\u2026",
+      "title": "Long-Range Propagation and Anomalous Transport of Chiral Edge Modes in Kagome Metals",
+      "summary": "Understanding how chiral edge states emerge and propagate over long distances in metals is a fundamental challenge in quantum transport. Here we uncover switchable, spectrally iso\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34893v1",
-      "authors": "Steven A. H. de Rooij, Kian Syaifoel, Thomas Rugers"
+      "link": "https://arxiv.org/abs/2612.35044v1",
+      "authors": "Seigo Nakazawa, Yuma Murata, Youichi Yamakawa"
     },
     {
-      "title": "Optimal Long-time Trotter Convergence for Many-body Coulomb Systems",
-      "summary": "Simulating many-body Coulomb dynamics is central to quantum computational chemistry, yet the Coulomb singularity can cause severe order reduction in Trotter formulas. Even for the\u2026",
+      "title": "Robust Spatially Entangled Photons from Sub-wavelength Cooperative Emission",
+      "summary": "Cooperative emission can serve as an elegant way to generate path-entangled photon pairs. The finely structured interference pattern for widely separated emitters gives rise to a\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35830v1",
-      "authors": "Di Fang, Jiaqi Zhang"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37405v1",
+      "authors": "Priyankar Banerjee, Moritz Cygorek, Julian Wiercinski"
     },
     {
       "title": "ORBIT: On-Manifold Bayesian Rollout Inference and Planning for World Models",
@@ -538,28 +858,28 @@
       "authors": "Swapnil Parekh"
     },
     {
-      "title": "Limits to the Elastic Moduli of Three-Dimensional Composites",
-      "summary": "A key problem in the field of composite materials is the characterization of the range of their effective properties. For the effective bulk and shear moduli of isotropic two-phas\u2026",
+      "title": "Topological Reversals in Poynting-Vector Skyrmions Driven by Spin-Orbit Interaction",
+      "summary": "Optical energy flow can form a rich variety of topological textures, yet switching their topological charge at will as the field evolves remains an open problem. Here we use spin-\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35862v1",
-      "authors": "Christian Kern"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37034v1",
+      "authors": "Shen Xiao-Yi, Li Zhen-Ze, Chen Kun-Peng"
     },
     {
-      "title": "Absence of superconductivity in the half-filled Hubbard model",
-      "summary": "We prove that the ground states of the repulsive Hubbard model at half filling do not exhibit superconducting off-diagonal long-range order. For every interaction strength $U>0$ a\u2026",
+      "title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization",
+      "summary": "A two-qubit mixer can preserve the span of three allowed labels yet disturb the prepared state when the cost phase is zero. Eigenstate-aligned constraint-typed (EACT) compilation\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34872v1",
-      "authors": "Benedikt Fauseweh"
+      "link": "https://arxiv.org/abs/2612.35036v1",
+      "authors": "Chia-Ho Ou"
     },
     {
-      "title": "OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification",
-      "summary": "Large language models (LLMs) can write quantum programs, but existing systems usually handle a single subtask, such as generation or optimization, in a single programming framewor\u2026",
+      "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection",
+      "summary": "We explore an extended design space for quantum code surgery in which a target logical Pauli operator is measured by dissecting it into a product of low-weight section checks. We\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35827v1",
-      "authors": "Sharmin Afrose, Nicholas Stapleton, Ethan Seefried"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37397v1",
+      "authors": "Keller Blackwell, Parsa Bonderson, Andrew W. Cross"
     },
     {
       "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
@@ -570,28 +890,28 @@
       "authors": "Azalea Gui, Mehrdad Kazerani"
     },
     {
-      "title": "Spin Shift Currents in Correlated Rhombohedral Graphene",
-      "summary": "Generating pure spin currents optically without spin-orbit coupling (SOC) or magnetic atoms remains a fundamental challenge in spintronics, while the nonlinear optical properties\u2026",
+      "title": "Effect of Bi-rich inclusions on electrical transport properties in Bi-flux grown half-Heusler RPtBi (R=Sc and Gd)",
+      "summary": "We investigate the effect of inclusions on the electrical transport properties in half-Heusler RPtBi (R=Sc,Gd) single crystals, grown out of molten Bi. We determined the chemical\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35852v1",
-      "authors": "Jiangxu Li, Praveen Pai, Chiho Yoon"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36974v1",
+      "authors": "Jayashani S. T. Wickramasinghe, Gabriel L. Duncan, Elijah J. Smith"
     },
     {
-      "title": "High-fidelity coherent control of $^{87}$Sr nuclear-spin qubits in a cryogenic environment",
-      "summary": "Nuclear spins of alkaline-earth atoms offer a promising qubit encoding for neutral-atom quantum processors. The isotope $^{87}$Sr features ten nuclear-spin states in its electroni\u2026",
+      "title": "Which Local Measurements Make Unseen Compositions Predictable?",
+      "summary": "Learning systems are often trained on the parts of a system and then asked about the whole. For quantum systems this can fail: a model can reproduce every measurement taken on two\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34861v1",
-      "authors": "Xintong Su, Roberto Franco, Valerio Amico"
+      "link": "https://arxiv.org/abs/2612.34942v1",
+      "authors": "Andrea Gasparini, Diego Iacopetta"
     },
     {
-      "title": "Resummation Freedom and Memory in Open Quantum Systems",
-      "summary": "How much memory of its initial state does an open quantum system retain at long times? We show that finite-order perturbation theory cannot uniquely answer this question. The mapp\u2026",
+      "title": "Entanglement window for optimally timed quantum annealing",
+      "summary": "Quantum annealing seeks the solution of an optimization problem by slowly evolving a quantum system from a trivial initial state toward the ground state of a Hamiltonian encoding\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35782v1",
-      "authors": "Sirui Chen, Jiahao Chen, Dragomir Davidovi\u0107"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37381v1",
+      "authors": "Vishwabhushan Suresh Gholap, Siddhartha Santra"
     },
     {
       "title": "GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On",
@@ -602,28 +922,28 @@
       "authors": "Xiangyu Mu, Haijun Zhang, Dongliang Zhou"
     },
     {
-      "title": "Electrically Tunable Correlated Spin Gaps in Rhombohedral Graphene",
-      "summary": "Two-dimensional crystalline and moir\u00e9 materials have emerged as highly tunable platforms to study interaction-driven electronic states. While DC transport identifies a plethora of\u2026",
+      "title": "The electric toroidal monopole as an order parameter for chirality; from model clusters to crystalline tellurium",
+      "summary": "We investigate the suitability of various definitions of the monopole of the electric toroidal dipole moment, $G_0$, as an order parameter for chirality. Using both simple two-dim\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35851v1",
-      "authors": "Dasol Kim, Junseok Seo, Jiangxu Li"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36941v1",
+      "authors": "Masaki Kato, Alex Hallett, Carl P. Romao"
     },
     {
-      "title": "Curvature of the superconducting density matrix functional from the Eliashberg self-energy",
-      "summary": "Relating the one-particle Green's function to density matrix functionals has been a recurring theme in many-body theory. In thermal equilibrium, the time-dependent Green's functio\u2026",
+      "title": "Multigap superconductivity and direct Rashba in proximitized Ge",
+      "summary": "Germanium based super-semi structures for quantum computation has gained attention for its silicon and CMOS compatibility, its large hole mobilities, and the ability to induce a h\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34852v1",
-      "authors": "Ryosuke Akashi"
+      "link": "https://arxiv.org/abs/2612.34921v1",
+      "authors": "Florinda Vi\u00f1as Bostr\u00f6m, Karsten Flensberg"
     },
     {
-      "title": "Alignment and orientation of CH$_3$Br by optical and THz laser pulse",
-      "summary": "This work presents a theoretical study of the alignment and orientation of CH$_3$Br molecules induced by optical and terahertz (THz) laser pulses in the absence of a static electr\u2026",
+      "title": "Quantum circuit compilation as learned control of atom world lines",
+      "summary": "On a reconfigurable neutral-atom array, compiling a quantum circuit amounts to weaving atom world lines to optimally realize prescribed entangling gates. The physical costs of tra\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35746v1",
-      "authors": "E. A. Koval"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37364v1",
+      "authors": "Hyejin Kim, Yichen Xu, Eun-Ah Kim"
     },
     {
       "title": "Gauge-field production in hybrid inflation with kinetic coupling",
@@ -634,28 +954,28 @@
       "authors": "Anastasia V. Lysenko, Oleksandr O. Sobol, Stanislav I. Vilchinskii"
     },
     {
-      "title": "Surface structures on Te(0001) observed by STM",
-      "summary": "We imaged various surface reconstruction on two semiconducting tellurium (0001) single crystals using a low-temperature scanning tunneling microscopy (LT-STM) system. One of the c\u2026",
+      "title": "Magnetic structure and switching in amorphous Sm$_{0.17}$Co$_{0.83}$/Tb$_{x}$Co$_{1-x}$ bilayer films",
+      "summary": "We investigate the magnetic properties of amorphous bilayers consisting of ferrimagnetic Tb$_x$Co$_{1-x}$ ($x=0.18$--$0.26$, thickness 5--20 nm), deposited on top of a 20 nm thick\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35842v1",
-      "authors": "Michael Dreyer, Pengke Li, Robert E. Butera"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36932v1",
+      "authors": "Sebastian George, Viktor Djurberg, Fridrik Magnus"
     },
     {
-      "title": "Squeezed-light-induced superconductivity",
-      "summary": "A central challenge in light-induced superconductivity is to promote Cooper pairing on ultrafast timescales with limited fluence. We show theoretically that field fluctuations and\u2026",
+      "title": "Electronic evidence for intrinsic topological pairing in spin-triplet superconductor K2Cr3As3",
+      "summary": "Achieving intrinsic topological superconductivity is a fundamental challenge. The spin-triplet superconductor K2Cr3As3 has been proposed to realize intrinsic topological pairing h\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34837v1",
-      "authors": "Shohei Imai, Kazuaki Takasan"
+      "link": "https://arxiv.org/abs/2612.34902v1",
+      "authors": "Chao Yan, Xiao-Yu Yan, Jing Li"
     },
     {
-      "title": "Dual-band gigahertz-clocked quantum key distribution with quantum-dot single-photon sources",
-      "summary": "Semiconductor quantum dots have matured into a leading platform for deterministic single-photon sources and have recently shown an advantage over attenuated lasers in quantum cryp\u2026",
+      "title": "Constant curvature monotone metrics on quantum state spaces",
+      "summary": "We determine all monotone Riemannian metrics of constant sectional curvature on the state spaces of finite quantum systems. For a qubit, constant scalar curvature, the Einstein co\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35733v1",
-      "authors": "Koray Kaymazlar, Mareike Schmitz, Robert Behrends"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37330v1",
+      "authors": "Andrew Lesniewski"
     },
     {
       "title": "Walking and Running on Yielding and Fluidizing Ground",
@@ -666,28 +986,28 @@
       "authors": "Feifei Qian, Tingnan Zhang, Chen Li"
     },
     {
-      "title": "Intrinsic exchange bias from incoherent intercalant registry in a non-coplanar antiferromagnet",
-      "summary": "Non-coplanar antiferromagnets (AFMs) host topologically non-trivial, 3D spin architectures that are highly desirable platforms for next-generation spintronics. While their exotic\u2026",
+      "title": "Robust Bayesian Inference for ODE Models using Energy Score Informed Power Posteriors",
+      "summary": "Deterministic models based on ordinary differential equations (ODEs) describe population dynamics, neuronal excitability and disease transmission, and their predictions inform sci\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35834v1",
-      "authors": "Oscar Gonzalez, Ariana Ray, Shannon S. Fender"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36915v1",
+      "authors": "Jiamin Xu, TrungTin Nguyen, David T. Frazier"
     },
     {
-      "title": "Localized Majorana spintronics in the topological superconductor Fe(Te,Se)",
-      "summary": "In topological superconductors, Majorana zero modes are predicted to exhibit spin polarization-a hallmark property that distinguishes them from non-topological states. However, ex\u2026",
+      "title": "Recombination of non-equilibrium quasiparticles in disordered superconductors",
+      "summary": "Disordered superconductors promise to improve superconducting microwave circuits, such as qubits and radiation detectors, but typically show an unexplained excess microwave loss.\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34820v1",
-      "authors": "Hanbin Deng, Wei Song, Fazhi Yang"
+      "link": "https://arxiv.org/abs/2612.34893v1",
+      "authors": "Steven A. H. de Rooij, Kian Syaifoel, Thomas Rugers"
     },
     {
-      "title": "Invertibility and the variational bound in neural canonical transformations for fermions at finite temperature",
-      "summary": "We study invertibility in neural canonical transformations, which apply a learned coordinate map to orthonormal base states to model interacting fermions at finite temperature. An\u2026",
+      "title": "Minimum-weight decoding of general qLDPC codes with linear expected sequential time and logarithmic expected parallel time",
+      "summary": "Minimum-weight decoding (MWD) is highly effective at suppressing logical errors in general quantum low-density parity-check (qLDPC) codes but can take exponential time in the wors\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35727v1",
-      "authors": "Sam Cochran, James Stokes, Shravan Veerapaneni"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37329v1",
+      "authors": "Yuanchen Zhao, Yi Yuan, Dong E. Liu"
     },
     {
       "title": "Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview",
@@ -698,28 +1018,28 @@
       "authors": "Malte Krack, Tobias Weidemann, Johann Gross"
     },
     {
-      "title": "Quantum-metric-driven search for bright excitons in two-dimensional semiconductors",
-      "summary": "Optically bright monolayers have been sought since the discovery of strong emission from two-dimensional MoS$_2$. However, $GW$-Bethe-Salpeter calculations are too costly for high\u2026",
+      "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+      "summary": "Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools a\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35763v1",
-      "authors": "Binbin Liu, Nicola Marzari"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36904v1",
+      "authors": "Ahmed Sheikh, Hima Umayya, Ahmed El-Naggar"
     },
     {
-      "title": "Thermoelectric limits to the detection of nonreciprocal charge transport in YBa$_2$Cu$_3$O$_{7-\u03b4}$ Tesla valves",
-      "summary": "We present nonlinear transport measurements on nanoscale Tesla valves (TVs) patterned from 50 nm- and 10 nm-thick YBa$_2$Cu$_3$O$_{7-\u03b4}$ (YBCO) films, with widths from 220 nm down\u2026",
+      "title": "Absence of superconductivity in the half-filled Hubbard model",
+      "summary": "We prove that the ground states of the repulsive Hubbard model at half filling do not exhibit superconducting off-diagonal long-range order. For every interaction strength $U>0$ a\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34788v1",
-      "authors": "N\u00faria Alcalde-Herraiz, Karn Rongrueangkul, Viktor Fril\u00e9n"
+      "link": "https://arxiv.org/abs/2612.34872v1",
+      "authors": "Benedikt Fauseweh"
     },
     {
-      "title": "Nanophotonic Squeezers and High-bandwidth Photodetectors for Ultrafast Quantum Computation",
-      "summary": "Photonic quantum information processors offer the prospect of operating at clock rates governed by optical rather than electronic bandwidth. In practice, this advantage is often r\u2026",
+      "title": "Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems",
+      "summary": "Sample-based quantum diagonalization (SQD) uses a quantum processor to sample determinants from a correlated circuit and diagonalizes the Hamiltonian classically in the subspace t\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35712v1",
-      "authors": "Michael S. Bullock, Parash Thapalia, Mohammadhassan Maghsoudian"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37285v1",
+      "authors": "Emanuele Ricci, Werner Dobrautz"
     },
     {
       "title": "Crowd accumulation turns bottleneck egress into a social dilemma",
@@ -730,28 +1050,28 @@
       "authors": "Sebasti\u00e1n Bouzat, Marcelo N Kuperman"
     },
     {
-      "title": "Deuterated formaldehyde in interstellar ice analogues: Laboratory infrared spectra in H2O-, CO-, and CO2-rich environments",
-      "summary": "Formaldehyde (H$_2$CO) is an important intermediate in interstellar ice chemistry, and its deuterated isotopologues can provide information on the chemical history of cold molecul\u2026",
+      "title": "Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation",
+      "summary": "Dislocation cores govern multiple properties of covalent crystals. However, configurations accessible from growth or deformation remain limited to near-equilibrium states, restric\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35714v1",
-      "authors": "Heidy M. Quiti\u00e1n-Lara, Adam Vyjidak, Barbara Michela Giuliano"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36897v1",
+      "authors": "Lin Yao, Han Yang, Mingwei Gao"
     },
     {
-      "title": "Thermomagnetic Flux Avalanches Triggered by External Perturbations in Metastable Critical States of Nb Films",
-      "summary": "Thermomagnetic flux avalanches threaten the stability of superconducting thin films, producing magnetic noise, voltage transients, and local heating. We investigate metastable cri\u2026",
+      "title": "High-fidelity coherent control of $^{87}$Sr nuclear-spin qubits in a cryogenic environment",
+      "summary": "Nuclear spins of alkaline-earth atoms offer a promising qubit encoding for neutral-atom quantum processors. The isotope $^{87}$Sr features ten nuclear-spin states in its electroni\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34780v1",
-      "authors": "Danusa do Carmo, Antonio Marcos Helgueira de Andrade, Ana Augusta Mendon\u00e7a de Oliveira"
+      "link": "https://arxiv.org/abs/2612.34861v1",
+      "authors": "Xintong Su, Roberto Franco, Valerio Amico"
     },
     {
-      "title": "Generalized coherent states with matrix arguments and applications in quantum information",
-      "summary": "In this work, we construct a new type of truncated generalized coherent states that take a square matrix as argument which is a linear combination of Fock projectors, with the coe\u2026",
+      "title": "Efficient Quantum Hahn and Jacobi Transforms via Clebsch-Gordan Coupling",
+      "summary": "We give quantum circuits for Clebsch-Gordan, Hahn, and Jacobi transforms whose gate and ancilla-qubit counts are polylogarithmic in all relevant input parameters. The implied cons\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35697v1",
-      "authors": "Du\u0161an Popov"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37284v1",
+      "authors": "Chaowen Guan, Akshit Katiyar"
     },
     {
       "title": "Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation",
@@ -762,28 +1082,28 @@
       "authors": "Nick Alger, Tucker Hartland, Srinivas Eswar"
     },
     {
-      "title": "High-speed volumetric measurement in transparent soft solids with application to fracture",
-      "summary": "Many rapidly evolving processes in soft materials involve three-dimensional geometry and mechanical fields that cannot be fully resolved by conventional imaging methods. This chal\u2026",
+      "title": "Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges",
+      "summary": "Accurately capturing long-range electrostatic interactions remains a persistent challenge for machine-learned interatomic potentials (MLIPs). We address this by augmenting the Gra\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35691v1",
-      "authors": "Xinyue Wei, Chenzhuo Li, John M. Kolinski"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36891v1",
+      "authors": "Angela Rittsteuer, Anton Bochkarev, Tobias Hilpert"
     },
     {
-      "title": "Fermi liquid theory of intraband high harmonic generation",
-      "summary": "In this work we model the electron dynamics which produce high harmonic generation (HHG) in solids using the well established theories of Fermi gases and Fermi liquids within the\u2026",
+      "title": "Curvature of the superconducting density matrix functional from the Eliashberg self-energy",
+      "summary": "Relating the one-particle Green's function to density matrix functionals has been a recurring theme in many-body theory. In thermal equilibrium, the time-dependent Green's functio\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34745v1",
-      "authors": "Lewis Ross, Javier Rivera Dean, Philipp Stammer"
+      "link": "https://arxiv.org/abs/2612.34852v1",
+      "authors": "Ryosuke Akashi"
     },
     {
-      "title": "Optimally engineering two-photon bosonic states with heralded linear optics",
-      "summary": "Photonic platforms combining single-photon sources, programmable linear-optical circuits, and single-photon detectors offer a versatile route to engineer and control multiphoton s\u2026",
+      "title": "Newton standing on the shoulders of DMRG: quadratically convergent tensor network algorithms",
+      "summary": "We construct a quadratically convergent algorithm for contracting two-dimensional tensor networks. At the heart of our method lies a natural fixed-point condition that characteriz\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35688v1",
-      "authors": "Tommaso Francalanci, Massimo Palladini, Taira Giordani"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37277v1",
+      "authors": "Lander Burgelman, Luke Hodgkiss, Michael P. Zaletel"
     },
     {
       "title": "Second-order dynamical systems with fixed-time stability for inverse quasi-variational inequality problems",
@@ -794,28 +1114,28 @@
       "authors": "Tran Van Nam"
     },
     {
-      "title": "Physical Properties of Type Ibn Supernovae and of Their Progenitor Circumstellar Material from Bolometric Light Curve Modeling",
-      "summary": "Type Ibn supernovae (SNe) are a rare class of interacting H-poor SNe, whose progenitor systems have yet to be definitively identified. We construct the bolometric light curves of\u2026",
+      "title": "Giant zero-field spin splitting and parallel-field magnetoresistance in (001)- and (111)-oriented Al2O3/SrTiO3 heterostructures with high electron concentration",
+      "summary": "We investigate the magnetotransport properties of (001)- and (111)-oriented Al2O3/SrTiO3 heterostructures with high electron concentration. Weak-antilocalization analysis yields a\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35683v1",
-      "authors": "Tom Ben-Ami, Iair Arcavi"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36874v1",
+      "authors": "Zhu Qin, Ding Bang Zhou, Yang Yang"
     },
     {
-      "title": "Packing-Guided Design of Hypervalent Hydrides for High-Temperature Superconductivity at Reduced Pressures",
-      "summary": "Metallic hydrogen is predicted to exhibit high-temperature superconductivity, but its realization requires extreme pressures. Chemical precompression lowers the stabilization pres\u2026",
+      "title": "Squeezed-light-induced superconductivity",
+      "summary": "A central challenge in light-induced superconductivity is to promote Cooper pairing on ultrafast timescales with limited fluence. We show theoretically that field fluctuations and\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34676v1",
-      "authors": "Hao Ma, Tian Cui, Qiwen Jiang"
+      "link": "https://arxiv.org/abs/2612.34837v1",
+      "authors": "Shohei Imai, Kazuaki Takasan"
     },
     {
-      "title": "Extensive Nonstabilizerness of Exact Infinite-Temperature Eigenstates",
-      "summary": "Eigenstates of nonintegrable many-body systems are expected to be locally thermal, but few such eigenstates are known in closed form. In a local two-body Hamiltonian of N spins, a\u2026",
+      "title": "Ultimate limits for tracking stochastic signals with noisy quantum probes",
+      "summary": "Real-world quantum sensors must track signals that fluctuate in time, whereas the limits of noisy quantum metrology are established mainly for static parameters. Bounds on their t\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35684v1",
-      "authors": "Dongheng Qian, Zhaochen Liu"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37266v1",
+      "authors": "Elisabet Roda-Salichs, Jan Ko\u0142ody\u0144ski, John Calsamiglia"
     },
     {
       "title": "STANCE: Contact-Routed World Models for Differentiable Humanoid Control",
@@ -826,28 +1146,28 @@
       "authors": "Xiaolei Chu, Guanren Zhou, Ziqi Wang"
     },
     {
-      "title": "Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materials",
-      "summary": "Correlative, scale-bridging nanotomography is essential to link process, structure, and properties in hierarchical porous materials, but individual imaging modalities face a trade\u2026",
+      "title": "Electrical stabilization of surface-induced charge noise for optically integrated quantum repeater nodes",
+      "summary": "Solid-state color centers are a promising platform for multi-node quantum networks. They offer long coherence times, can serve as multi-qubit quantum repeater nodes with electron\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35677v1",
-      "authors": "Dominik Drobek, Tom Kirstein, Niklas Eiermann"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36827v1",
+      "authors": "Adil Han Dogan, Timo Steidl, Pierre Kuna"
     },
     {
-      "title": "Residual $ZZ$ coupling as a thermodynamic resource for daemonic work extraction from a quantum battery",
-      "summary": "Maxwell's demon illustrates how information about a physical system can be used to increase the work extracted from it. In quantum batteries, this principle can be exploited by mo\u2026",
+      "title": "Localized Majorana spintronics in the topological superconductor Fe(Te,Se)",
+      "summary": "In topological superconductors, Majorana zero modes are predicted to exhibit spin polarization-a hallmark property that distinguishes them from non-topological states. However, ex\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34673v1",
-      "authors": "Seyed Navid Elyasi"
+      "link": "https://arxiv.org/abs/2612.34820v1",
+      "authors": "Hanbin Deng, Wei Song, Fazhi Yang"
     },
     {
-      "title": "Synchronistic quantum correlations",
-      "summary": "Building on the notion of synchronized dynamics introduced by Lie and Kwon for interferometric probes of open quantum systems, we investigate how synchronistic effects manifest in\u2026",
+      "title": "Absolutely maximally entangled states of fifteen qutrits do not exist",
+      "summary": "No pure state of fifteen qutrits can have every seven-qutrit reduction maximally mixed. The prescribed marginal purities satisfy the shadow inequalities and Scott's correlation te\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35674v1",
-      "authors": "James Fullwood, Weixiang Ye"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37243v1",
+      "authors": "Palash Pandya"
     },
     {
       "title": "Extended quantum diffusion approach to capture reactions with actinides",
@@ -858,28 +1178,28 @@
       "authors": "Sargsyan V. V., Seif W. M., Antonenko N. V."
     },
     {
-      "title": "The Electromagnetic Life and Death of Ultra-Short-Period Planets",
-      "summary": "Ultra-short-period planets (USPs) experience some of the most extreme interactions with their host star. Although magnetic star-planet interactions are expected to be the dominant\u2026",
+      "title": "Magnetoelectric Control of Antiferromagnetic Domains in a PT-Symmetric Cairo Lattice",
+      "summary": "Controlling the antiferromagnetic order parameter in fully compensated antiferromagnets is a central challenge in spintronics, as the absence of net magnetization limits conventio\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35672v1",
-      "authors": "Vincent Savignac, Eve J. Lee"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36813v1",
+      "authors": "Jeongsoo Park, Ana-Marija Nedi\u0107, Pahuni Jain"
     },
     {
-      "title": "From surface spectroscopy to macroscopic properties in quantum materials: the strontium ruthenates as model systems",
-      "summary": "Quantum materials harbour a plethora of ground states that are often in close proximity to each other and can be manipulated with modest stimuli, such as magnetic field or strain.\u2026",
+      "title": "Thermoelectric limits to the detection of nonreciprocal charge transport in YBa$_2$Cu$_3$O$_{7-\u03b4}$ Tesla valves",
+      "summary": "We present nonlinear transport measurements on nanoscale Tesla valves (TVs) patterned from 50 nm- and 10 nm-thick YBa$_2$Cu$_3$O$_{7-\u03b4}$ (YBCO) films, with widths from 220 nm down\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34576v1",
-      "authors": "Carolina A. Marques, Luke C. Rhodes, Phil D. C. King"
+      "link": "https://arxiv.org/abs/2612.34788v1",
+      "authors": "N\u00faria Alcalde-Herraiz, Karn Rongrueangkul, Viktor Fril\u00e9n"
     },
     {
-      "title": "Quantum Steady States under Resetting: Sharp Restart Is Optimal",
-      "summary": "Resetting a quantum system at random times drives it into a steady state that can carry entanglement absent from the reset state. We show that for unconditional renewal resetting\u2026",
+      "title": "Q-STEP: Scaling Distributed Quantum Execution via Depth-Aware Workload Decomposition",
+      "summary": "Distributed quantum computing (DQC) can execute circuits beyond the operating envelope of a single quantum processor. Circuit cutting supports this model by decomposing circuits f\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35658v1",
-      "authors": "Daniel Freedman"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37233v1",
+      "authors": "Shuwen Kan, Panayiotis Christou, Kaixun Hua"
     },
     {
       "title": "A family of transcritical exact solutions for the 2D nonlinear shallow water equations: draining vortex inspired by a black hole",
@@ -890,28 +1210,28 @@
       "authors": "Behzad Nazari"
     },
     {
-      "title": "Machine Learning-Assisted Design of Self-Complementary Metasurfaces for Enhanced Mechanical Retention",
-      "summary": "Self-complementary metasurfaces provide mechanical retention through geometric interlocking, interfacial adhesion, or both. Designing these interfaces requires balancing mechanica\u2026",
+      "title": "Material and chamber transferability of an unsupervised neural azimuth estimation framework calibrated with a single labeled RHEED video",
+      "summary": "Locating the crystallographic azimuth of a rotating substrate by reflection high-energy electron diffraction (RHEED) is manual at every mounting. Our earlier data-efficient neural\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35663v1",
-      "authors": "Yufeng Xi, Mitchell Anthamatten, Hesam Askari"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36811v1",
+      "authors": "Bart\u0142omiej Turowski, Zofia Kopacz-Maj, Wojciech Zaleszczyk"
     },
     {
-      "title": "Charge Density Wave Order Enhances Ising Superconductivity in Bilayer NbSe$_2$",
-      "summary": "In Ising superconductors, spin--orbit coupling and broken inversion symmetry lock the spins of the Cooper pairs out of plane, allowing two-dimensional superconductivity to survive\u2026",
+      "title": "Thermomagnetic Flux Avalanches Triggered by External Perturbations in Metastable Critical States of Nb Films",
+      "summary": "Thermomagnetic flux avalanches threaten the stability of superconducting thin films, producing magnetic noise, voltage transients, and local heating. We investigate metastable cri\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34474v1",
-      "authors": "Alessandro Orsini, Adolfo O. Fumega"
+      "link": "https://arxiv.org/abs/2612.34780v1",
+      "authors": "Danusa do Carmo, Antonio Marcos Helgueira de Andrade, Ana Augusta Mendon\u00e7a de Oliveira"
     },
     {
-      "title": "Stretched-exponentially sharp local counterdiabatic driving",
-      "summary": "In a fully interacting many-body setting, we prove that a slowly driven system remains stretched-exponentially close to an appropriately dressed ground state, provided the Hamilto\u2026",
+      "title": "On the minimum length of permutation-invariant codes",
+      "summary": "We prove a Hamming-type bound on the length of $K$-dimensional permutation invariant qubit codes, showing that correcting $t$ errors necessarily requires length $n\\ge Kt^2(1-o(1))\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35653v1",
-      "authors": "Sven Bachmann, Marcel Maier, Amanda Young"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37222v1",
+      "authors": "Alexander Barg"
     },
     {
       "title": "ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor",
@@ -922,28 +1242,28 @@
       "authors": "Fangcheng Jin, Yuqi Wang, Xiaoze Yuan"
     },
     {
-      "title": "Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise",
-      "summary": "Quantum computers provide direct access to the real-time evolution of strongly correlated impurity models, allowing extraction of the Green's functions required by dynamical mean-\u2026",
+      "title": "Vacuum-Rabi-like mode splitting in molecular aggregate-doped polymer thin films on transparent substrates using single-channel coherent perfect absorption",
+      "summary": "We observed vacuum-Rabi-like mode splitting in a 1230 nm thick polyvinylpyrrolidone (PVP) film containing J-aggregates of tetraphenylporphyrin tetrasulfonic acid (TPPS) on a trans\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35649v1",
-      "authors": "Janik Kramer, Rene B\u00f6ttcher, Nele Burchartz"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36805v1",
+      "authors": "Mayu Hasegawa, Kazuaki Nakata, Kyohei Yamashita"
     },
     {
-      "title": "Toward quantum simulation of holographic ground states: costs and limits of sample-based Krylov quantum diagonalization for the Maldacena-Qi model",
-      "summary": "Sample-based Krylov quantum diagonalization (SKQD) is a hybrid method: a quantum computer samples bitstrings from time-evolved copies of a simple state, and a classical computer d\u2026",
+      "title": "Fermi liquid theory of intraband high harmonic generation",
+      "summary": "In this work we model the electron dynamics which produce high harmonic generation (HHG) in solids using the well established theories of Fermi gases and Fermi liquids within the\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34347v1",
-      "authors": "Ashutosh Tripathi, Mart\u00ed Berenguer, Hyun-Sik Jeong"
+      "link": "https://arxiv.org/abs/2612.34745v1",
+      "authors": "Lewis Ross, Javier Rivera Dean, Philipp Stammer"
     },
     {
-      "title": "Hierarchical post-selection of resource states for the RHG lattice",
-      "summary": "We introduce hierarchical post-selection (HPS) for measurement-based quantum computation on the Raussendorf--Harrington--Goyal (RHG) lattice. By selectively replacing independentl\u2026",
+      "title": "Krylov complexity of confined strings: every band counts",
+      "summary": "The kinks of a confined string stay bound, yet the Krylov complexity of the string can grow without limit. Krylov complexity, the mean depth a state reaches along the chain of sta\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35651v1",
-      "authors": "David Dentelski"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37196v1",
+      "authors": "Ajit Prasad Mahapatra, Abhishek Chowdhury"
     },
     {
       "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
@@ -954,28 +1274,28 @@
       "authors": "David Aguirre, Mikel Sanz"
     },
     {
-      "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
-      "summary": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games wit\u2026",
+      "title": "Infrastructural governance of particle physics communication before the Web: SLAC's preprints newsletter as boundary object and cultural technique",
+      "summary": "This article investigates the Stanford Linear Accelerator Center (SLAC) library's weekly preprints newsletter \"Preprints in Particles and Fields,\" launched in 1969. Drawing on med\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35623v1",
-      "authors": "Ramin Nakhli, Antoine Mercier, Mahesh Reddy"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36784v1",
+      "authors": "Phillip H. Roth"
     },
     {
-      "title": "Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density",
-      "summary": "Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled b\u2026",
+      "title": "Packing-Guided Design of Hypervalent Hydrides for High-Temperature Superconductivity at Reduced Pressures",
+      "summary": "Metallic hydrogen is predicted to exhibit high-temperature superconductivity, but its realization requires extreme pressures. Chemical precompression lowers the stabilization pres\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34325v1",
-      "authors": "Yongheng Ge, Xiaoxu Wang, Jinyu Zou"
+      "link": "https://arxiv.org/abs/2612.34676v1",
+      "authors": "Hao Ma, Tian Cui, Qiwen Jiang"
     },
     {
-      "title": "Squeezed matter-wave diffraction from a correlated quantum grating",
-      "summary": "Matter-wave diffraction exploits particles, from electrons to ultracold atoms, as quantum probes of spatial order. The probed structures, however, are typically described by class\u2026",
+      "title": "A Tale of Multiple Observers: Quantum Reference Frames in Gauge Systems and Gravity",
+      "summary": "Gauge symmetries create redundancies in the description of a system, so they blur what the physically relevant degrees of freedom are. Quantum reference frames (QRFs) are a tool t\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35646v1",
-      "authors": "Panagiotis Christodoulou, Jacob F. Fricke, Nicol\u00f2 Montalti"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37167v1",
+      "authors": "Julian De Vuyst"
     },
     {
       "title": "Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy",
@@ -986,28 +1306,28 @@
       "authors": "A. Bhardwaj, Ubaid Ahmed, O. Tyc"
     },
     {
-      "title": "Volume oscillations sustain more replicating templates than any equilibrium in a reversible autocatalytic network",
-      "summary": "Can a periodic change of volume, as in wet--dry cycles on the early Earth, serve as a thermodynamic resource that sustains self-replicating polymers beyond what any equilibrium al\u2026",
+      "title": "An Introduction to Projective Representations of Groups",
+      "summary": "These notes provide an introduction to the theory of projective representations of finite groups. For simplicity, we work primarily over the field $\\mathbb{C}$ of complex numbers,\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35522v1",
-      "authors": "Andrew Shiller, Vincent Du, Zhiyue Lu"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36774v1",
+      "authors": "Sumana Hatui, Pooja Singla"
     },
     {
-      "title": "Mode-zero instability driven by the main cavity with PI feedback in double-rf systems",
-      "summary": "The interplay among the beam, rf cavities, and low-level rf (LLRF) feedback is critical to the longitudinal stability in diffraction-limited storage rings. In double-rf systems em\u2026",
+      "title": "Residual $ZZ$ coupling as a thermodynamic resource for daemonic work extraction from a quantum battery",
+      "summary": "Maxwell's demon illustrates how information about a physical system can be used to increase the work extracted from it. In quantum batteries, this principle can be exploited by mo\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34019v1",
-      "authors": "Wenshu Liang, Tianlong He, Qing Luo"
+      "link": "https://arxiv.org/abs/2612.34673v1",
+      "authors": "Seyed Navid Elyasi"
     },
     {
-      "title": "Sequence Dependence in the Partial Distillation of Graph States",
-      "summary": "Conventional graph state purification consumes multiple copies of the target. For large graphs, even a second copy can be difficult to prepare and distribute with sufficient fidel\u2026",
+      "title": "Thermodynamic Precision Limits in Non-Abelian Quantum Transport",
+      "summary": "Thermodynamic uncertainty relations reveal a fundamental trade-off between single-current precision and dissipation. Realistic nonequilibrium processes, however, sustain multiple\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35645v1",
-      "authors": "Mingyuan Wang"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37153v1",
+      "authors": "Hongzhen Chen"
     },
     {
       "title": "Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems",
@@ -1018,28 +1338,28 @@
       "authors": "J. Amira Geuther, Jeremy O. Richardson"
     },
     {
-      "title": "QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations",
-      "summary": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. Qua\u2026",
+      "title": "Determination of the Phase Boundary between Hexagonal and Cubic Diamond",
+      "summary": "Hexagonal diamond (HD) has attracted considerable attention owing to recent advances in phase-pure bulk synthesis. However, the pressure-temperature ($P$-$T$) conditions for HD re\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35517v1",
-      "authors": "Luochen Kuang, Jiyu Chen"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36768v1",
+      "authors": "Menghan Wang, Yangbin Wang, Yihan Dou"
     },
     {
-      "title": "Robust superconducting and excitonic states at twofold higher-order Van Hove singularities in hexagonal lattices",
-      "summary": "We investigate competing electronic instabilities in hexagonal systems hosting twofold higher-order van Hove singularities at two valleys using the parquet renormalization group a\u2026",
+      "title": "From surface spectroscopy to macroscopic properties in quantum materials: the strontium ruthenates as model systems",
+      "summary": "Quantum materials harbour a plethora of ground states that are often in close proximity to each other and can be manipulated with modest stimuli, such as magnetic field or strain.\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.34016v1",
-      "authors": "Xinloong Han, Xianxin Wu"
+      "link": "https://arxiv.org/abs/2612.34576v1",
+      "authors": "Carolina A. Marques, Luke C. Rhodes, Phil D. C. King"
     },
     {
-      "title": "Multi-seed Krylov complexity and Ruelle-Pollicott resonances of Floquet evolution",
-      "summary": "Krylov basis provides a convenient description for operator dynamics, but assigns an unnaturally large complexity to distant simple operators and fails to capture the spatial stru\u2026",
+      "title": "Quantum Fisher information description of decoherence and fluctuation forces",
+      "summary": "We establish a relation between the decoherence of an open quantum system and the quantum Fisher information (QFI) encoded in its environment pertaining to a specific system obser\u2026",
       "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35643v1",
-      "authors": "Dmitrii A. Trunin"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.37138v1",
+      "authors": "Clemens Jakubec, Kanu Sinha"
     },
     {
       "title": "Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials",
@@ -1050,28 +1370,20 @@
       "authors": "Noah J. Hourigan, Louie Slocombe, Adam P. Motala"
     },
     {
-      "title": "Agentic Nanoindentation",
-      "summary": "Large language model (LLM) agents now operate laboratory instruments, extending self-driving laboratories from closed-loop Bayesian optimization toward hypothesis-driven autonomou\u2026",
+      "title": "Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface",
+      "summary": "We investigate the planar Hall effect at a topological insulator--altermagnet interface within the semiclassical Boltzmann formalism, using a Bi$_2$Se$_3$/RuO$_2$(001) slab as a p\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35516v1",
-      "authors": "Vivek Chawla, Prasad Iyer, Yang Ho"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36703v1",
+      "authors": "Juhi Singh, Narayan Mohanta"
     },
     {
-      "title": "Itinerant magnetism in the bilayer Rashba-Hubbard model near Van Hove fillings in RPA and FLEX approaches",
-      "summary": "The bilayer Rashba-Hubbard model has been studied as a minimal model to capture the interplay of correlations and spin-orbit coupling in quasi-two-dimensional systems with local i\u2026",
+      "title": "Charge Density Wave Order Enhances Ising Superconductivity in Bilayer NbSe$_2$",
+      "summary": "In Ising superconductors, spin--orbit coupling and broken inversion symmetry lock the spins of the Cooper pairs out of plane, allowing two-dimensional superconductivity to survive\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.33874v1",
-      "authors": "Taehyeok Kim, Changhee Lee, Jinu Park"
-    },
-    {
-      "title": "The Algebraic Geometry of Frustration-Free Ferromagnets: From Ground State Manifolds to Unitary Designs",
-      "summary": "We study the ground states of frustration-free Hamiltonians and give simple sufficient algebraic conditions for determining whether the ground state space is spanned by a (general\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35639v1",
-      "authors": "Marco Lastres, Sanjay Moudgalya"
+      "link": "https://arxiv.org/abs/2612.34474v1",
+      "authors": "Alessandro Orsini, Adolfo O. Fumega"
     },
     {
       "title": "Global Existence and the Long-Wave Limit for Navier--Stokes Films with Order-One Thickness Variations",
@@ -1082,28 +1394,20 @@
       "authors": "Hang Yu"
     },
     {
-      "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
-      "summary": "In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC). This study aims to inve\u2026",
+      "title": "Two-Dimensional Altermagnetism and Intertwined Orders in the Layered V2Se2O Family",
+      "summary": "Identified as the momentum-space characteristic of altermagnets, crystal-symmetry-paired spin-momentum locking (CSML) provides a unified framework to understand novel responses in\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35590v1",
-      "authors": "Ferhat Ozgur Catak, Murat Kuzlu"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36694v1",
+      "authors": "Xingkai Cheng, Junwei Liu"
     },
     {
-      "title": "All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling",
-      "summary": "Superconducting quantum processors require fast reset between operations. Fixed-frequency transmons lack a frequency tuning knob, and a parity selection rule suppresses weak linea\u2026",
+      "title": "Toward quantum simulation of holographic ground states: costs and limits of sample-based Krylov quantum diagonalization for the Maldacena-Qi model",
+      "summary": "Sample-based Krylov quantum diagonalization (SKQD) is a hybrid method: a quantum computer samples bitstrings from time-evolved copies of a simple state, and a classical computer d\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.33779v1",
-      "authors": "Jingjing Hu, Dengfeng Li, Shuoming An"
-    },
-    {
-      "title": "Absence of exponential dephasing in two-dimensional diffusive quantum systems",
-      "summary": "How effectively can a chaotic many-body system act as a thermal bath? We investigate this question in two spatial dimensions by coupling a single spin to a chaotic diffusive quant\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35630v1",
-      "authors": "J. Alexander Jacoby, Curt von Keyserlingk, Sarang Gopalakrishnan"
+      "link": "https://arxiv.org/abs/2612.34347v1",
+      "authors": "Ashutosh Tripathi, Mart\u00ed Berenguer, Hyun-Sik Jeong"
     },
     {
       "title": "A Generalized Reynolds Model for Lubrication between Arbitrary Smooth Surfaces",
@@ -1114,28 +1418,20 @@
       "authors": "Guy Bayada, Jos\u00e9 M. Rodr\u00edguez, Raquel Taboada-V\u00e1zquez"
     },
     {
-      "title": "Persistent spin dynamics in the disordered kagome lattice antiferromagnet K2Co2Mg3Si12O30",
-      "summary": "The kagome spin lattice is a paradigmatic network where frustration induces strong quantum fluctuations and interplay between competing degrees of freedom, offering a platform to\u2026",
+      "title": "Enhanced Spectroscopies in the Ultraviolet Spectral Range: Materials, Mechanisms and Applications",
+      "summary": "Ultraviolet (UV) excitation places molecular resonance, plasmonic enhancement, and photochemical reactivity on a shared energy scale. Resonance with nucleobases and aromatic amino\u2026",
       "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35467v1",
-      "authors": "M. Barik, J. Khatua, U. Jena"
+      "date": "2026-12-22",
+      "link": "https://arxiv.org/abs/2612.36684v1",
+      "authors": "Huaizhou Jin, Yanqiu Zou, Gediminas Niaura"
     },
     {
-      "title": "Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor",
-      "summary": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at dista\u2026",
+      "title": "Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density",
+      "summary": "Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled b\u2026",
       "source": "Superconductivity",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.33759v1",
-      "authors": "Hans Hohenfeld, Moritz Schmidt, Elie Mounzer"
-    },
-    {
-      "title": "Time-optimal unital dynamics for a single qubit",
-      "summary": "We derive exact time-optimal state-conversion strategies for a single qubit under unital Lindblad dynamics bounded by a resource norm that separately weights Hamiltonian and dissi\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35614v1",
-      "authors": "Alfonso Fern\u00e1ndez de Bobadilla"
+      "link": "https://arxiv.org/abs/2612.34325v1",
+      "authors": "Yongheng Ge, Xiaoxu Wang, Jinyu Zou"
     },
     {
       "title": "On the periodic stability of oscillatory squeezing flow in an anisotropic porous medium",
@@ -1146,28 +1442,12 @@
       "authors": "Sanchita Pramanik, Timir Karmakar"
     },
     {
-      "title": "A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf",
-      "summary": "We present an analysis of the candidate progenitor system of SN 2026sqf in NGC 3310 ($d\\sim18\\,{\\rm Mpc}$), the nearest Type Ia supernova (SN) interacting with circumstellar mater\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35463v1",
-      "authors": "Aswin Suresh, Charles D. Kilpatrick, Wynn V. Jacobson-Gal\u00e1n"
-    },
-    {
-      "title": "Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals",
-      "summary": "Infinite-layer square-planar nickelates have become a family of unconventional high-temperature (high-Tc) superconductors(Ref.1-5) since the discovery of superconductivity at 15 K\u2026",
+      "title": "Mode-zero instability driven by the main cavity with PI feedback in double-rf systems",
+      "summary": "The interplay among the beam, rf cavities, and low-level rf (LLRF) feedback is critical to the longitudinal stability in diffraction-limited storage rings. In double-rf systems em\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33721v1",
-      "authors": "Yunong Wang, Lingfeng Xiao, Lingzhen Wang"
-    },
-    {
-      "title": "Error correction from sequentially emitted random matrix product codes",
-      "summary": "We study the protection of quantum information encoded into matrix product states (MPS), as generated by sequential photon generation from a register of quantum emitters. Alternat\u2026",
-      "source": "Quantum",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35617v1",
-      "authors": "Luca Lumia, Arman Sauliere, Guido Pupillo"
+      "link": "https://arxiv.org/abs/2612.34019v2",
+      "authors": "Wenshu Liang, Tianlong He, Qing Luo"
     },
     {
       "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
@@ -1178,28 +1458,12 @@
       "authors": "Daehwa Kim, Yolanda X. Zhu, Shuangyu Xie"
     },
     {
-      "title": "Complete Fick diffusion matrices of multicomponent liquid alloys from equilibrium molecular dynamics",
-      "summary": "The Fick matrix of multicomponent alloy melts is rarely known and usually approximated from tracer diffusivities with the Darken construction, which neglects correlated atomic mot\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35458v1",
-      "authors": "Joni Kaipainen, Tatu Pinomaa"
-    },
-    {
-      "title": "Competing Topological Superconducting and Charge-Density-Wave Orders in Chern Bands",
-      "summary": "We investigate competing Kohn--Luttinger superconducting and charge-density-wave (CDW) orders in Chern bands, within a model of electrons in a periodic magnetic field with zero ne\u2026",
+      "title": "Robust superconducting and excitonic states at twofold higher-order Van Hove singularities in hexagonal lattices",
+      "summary": "We investigate competing electronic instabilities in hexagonal systems hosting twofold higher-order van Hove singularities at two valleys using the parquet renormalization group a\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33689v1",
-      "authors": "Nabil Atlam, Gregory A. Fiete, Arun Bansil"
-    },
-    {
-      "title": "Few-photon scattering with time-modulated emitters in structured waveguides",
-      "summary": "Photon scattering from quantum emitters in structured waveguides, i.e., waveguides with a non-trivial energy dispersion, is a powerful way to generate non-classical states of ligh\u2026",
-      "source": "Quantum",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35606v1",
-      "authors": "Joan Agust\u00ed, Tom\u00e1s Levy-Yeyati, Victor Rueskov Christiansen"
+      "link": "https://arxiv.org/abs/2612.34016v1",
+      "authors": "Xinloong Han, Xianxin Wu"
     },
     {
       "title": "A Lightweight Model with Structured Actuation Memory for Full-Centerline Prediction of a Tendon-Driven Continuum Robot",
@@ -1210,28 +1474,12 @@
       "authors": "Merium Fazal Abbasi, Saood Ahmad, Abdalla Swikir"
     },
     {
-      "title": "Martel: A Persistent 3D World Generator",
-      "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35454v1",
-      "authors": "Martel Team, Zixuan Huang, Shreya Sharma"
-    },
-    {
-      "title": "Complementary photonic heat switches beyond the Foster bound",
-      "summary": "Photonic heat switches regulate the radiative energy exchanged between two electronic reservoirs through a superconducting circuit, and represent key building blocks for heat mana\u2026",
+      "title": "Itinerant magnetism in the bilayer Rashba-Hubbard model near Van Hove fillings in RPA and FLEX approaches",
+      "summary": "The bilayer Rashba-Hubbard model has been studied as a minimal model to capture the interplay of correlations and spin-orbit coupling in quasi-two-dimensional systems with local i\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33485v1",
-      "authors": "F. Giazotto"
-    },
-    {
-      "title": "Theory of scaling laws for lazy training dynamics of neural quantum states",
-      "summary": "Large neural networks have been used as ans\u00e4tze for ground states of quantum Hamiltonians, by optimising them with gradient descent on the variational energy. However, little is k\u2026",
-      "source": "Quantum",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35604v1",
-      "authors": "Tev\u017e Lotri\u010d, S. A. Parameswaran, Akshat Pandey"
+      "link": "https://arxiv.org/abs/2612.33874v1",
+      "authors": "Taehyeok Kim, Changhee Lee, Jinu Park"
     },
     {
       "title": "Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces",
@@ -1242,28 +1490,12 @@
       "authors": "Raidel Martin-Barrios, Ra\u00fal Bomb\u00edn, Oihana Galparsoro"
     },
     {
-      "title": "$\u03c7_0$: Empirical Laws Guide Atomistic Modeling at Scale",
-      "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more gene\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35451v1",
-      "authors": "Eric Qu, Tobias Kreiman, Kelvin Lee"
-    },
-    {
-      "title": "Self-Consistent Theory of Spin-Fluctuation-Mediated d-Wave Pairing and Pseudogap in the Quasi-Two-Dimensional Repulsive Hubbard Model",
-      "summary": "We investigate the interplay between spin-fluctuation-mediated pairing and the pseudogap in the quasi-two-dimensional repulsive Hubbard model. A static particle-hole-induced inter\u2026",
+      "title": "Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor",
+      "summary": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at dista\u2026",
       "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33390v1",
-      "authors": "Dingli Yuan, Pengyi Chen, Kaichao Zhang"
-    },
-    {
-      "title": "Quench spectroscopy in conformal systems beyond quasiparticles",
-      "summary": "Extracting universal data from the dynamics of strongly correlated quantum critical systems is a key objective for quantum simulation. In (1+1)D conformally invariant systems, fin\u2026",
-      "source": "Quantum",
       "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35601v1",
-      "authors": "M\u00e9abh I. L. Allen, Jack Kemp, Joel E. Moore"
+      "link": "https://arxiv.org/abs/2612.33759v1",
+      "authors": "Hans Hohenfeld, Moritz Schmidt, Elie Mounzer"
     },
     {
       "title": "Dynamical Friction of Binary Pulsars in Globular Clusters",
@@ -1272,294 +1504,6 @@
       "date": "2026-12-16",
       "link": "https://arxiv.org/abs/2612.26792v1",
       "authors": "Yi Xie, Lichun Wang"
-    },
-    {
-      "title": "SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy",
-      "summary": "Self-driving laboratories (SDLs) produce materials in large batches and require fast, automated characterization to match their high throughput. Scanning electron microscopy (SEM)\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35441v1",
-      "authors": "Kevin Zhang, Magnus Ma, Luke Menezes"
-    },
-    {
-      "title": "Defect-Mediated Melting and Charge-$4e$ Superconductivity of a Checkerboard Larkin-Ovchinnikov State",
-      "summary": "We study the stability and thermal melting of checkerboard Larkin-Ovchinnikov (LO2) order in the spin-imbalanced attractive Hubbard model on a square lattice. We extrapolate the B\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33350v1",
-      "authors": "Pengyi Chen, Kaichao Zhang, Junru Wu"
-    },
-    {
-      "title": "Quench dynamics of the particle number variance in gapless one-dimensional systems",
-      "summary": "We show that in a quantum one-dimensional gapless lattice model exposed to a global quantum quench the particle number variance (PNV) features a peculiar dynamical behavior. Altho\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35598v1",
-      "authors": "Giuliano Artale, Lorenzo Rossi, Fabrizio Dolcini"
-    },
-    {
-      "title": "CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI",
-      "summary": "A central challenge in embodied AI is generating connected spaces for navigation and objects that respond to physical contact. We present CommunityWeaver, a hierarchical framework\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.26777v1",
-      "authors": "Yiji Chen, Yuchen Xi, Youhan Xie"
-    },
-    {
-      "title": "Transverse Collective Dynamics in Iron Melt Near the Melting Point",
-      "summary": "The transverse collective dynamics of particles in iron melt at the temperature $T=1823$\\,K is described within the framework of the self-consistent relaxation theory, with the re\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35419v1",
-      "authors": "Bulat N. Galimzyanov, Anatolii V. Mokshin"
-    },
-    {
-      "title": "Effective theory of charge-6e condensation in kagome superconductors",
-      "summary": "Recent theoretical and experimental studies have suggested the emergence of charge-$6e$ order in the kagome compounds $A\\mathrm{V}_3\\mathrm{Sb}_5$. In this work, starting from a n\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33329v1",
-      "authors": "Pengyi Chen, Kaichao Zhang, Junru Wu"
-    },
-    {
-      "title": "Integrable Quantum Invisibility in Two Dimensions",
-      "summary": "Grinevich's two-dimensional potentials are invisible at a prescribed positive energy, where the scattering amplitude vanishes for every incident and outgoing direction. We identif\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35611v1",
-      "authors": "Daniele Bielli, Marco S. Bianchi, Francisco Correa"
-    },
-    {
-      "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
-      "summary": "Robotic grasping and in-hand manipulation with compliant fingertips typically enter an incipient-slip regime before macro slip, where part of the contact sticks while the remainde\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.26550v1",
-      "authors": "Mingxuan Li, Tiemin Li, Yao Jiang"
-    },
-    {
-      "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
-      "summary": "Germanium-tin (GeSn) alloys have emerged as a compelling group IV material system for Si-compatible optoelectronic applications, owing to their tunable direct band gap and compati\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35400v1",
-      "authors": "Adway Gupta, Cody Milne, Arunima K. Singh"
-    },
-    {
-      "title": "Flat-Band-Assisted Nematic Superconductivity in the Repulsive Kagome Hubbard Model",
-      "summary": "We study the repulsive kagome Hubbard model away from the upper van Hove singularity (vHs), where sublattice interference is less effective at suppressing scattering driven by the\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33310v1",
-      "authors": "Pengyi Chen, Kaichao Zhang, Junru Wu"
-    },
-    {
-      "title": "Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers",
-      "summary": "Using Gaussian boson sampling to solve computational problems requires encoding problem instances in input states and interferometer settings. For loop-based time-bin interferomet\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35526v1",
-      "authors": "Frederik Rosendal Rytter, J\u00f8rgen Ellegaard Andersen"
-    },
-    {
-      "title": "Stability Analysis of Nonlinear Spiking Control Systems",
-      "summary": "This work investigates the stability of spiking control systems characterized by impulsive, event-based dynamics. While recent stability results for linear spiking control systems\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.27257v1",
-      "authors": "Luke Eilers, Jean-Pascal Pfister"
-    },
-    {
-      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
-      "summary": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graf\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35321v1",
-      "authors": "Sri Maddukuri, Pinar Akcora, Sinan Keten"
-    },
-    {
-      "title": "Pairing-fluctuation theory of fermionic superfluidity beyond the ladder approximation: Popov corrections",
-      "summary": "We extend the pairing-fluctuation theory of fermionic superfluidity with one bare and one dressed fermion propagator ($G_0G$) beyond the ladder approximation by incorporating Popo\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33197v1",
-      "authors": "Kaichao Zhang, Junru Wu, Pengyi Chen"
-    },
-    {
-      "title": "Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width",
-      "summary": "Faster exponential decay can leave a larger population at late times. We study ground-state tunneling from a flat half-line well. As the barrier rises at fixed shape and width, th\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35487v1",
-      "authors": "Tinglong Feng"
-    },
-    {
-      "title": "Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals",
-      "summary": "Wearable eye tracking may help monitor operator fatigue during repetitive manual work, but estimates must generalize to people not seen during model training. Twenty-two adults co\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.26384v1",
-      "authors": "Margaret Bowen, Shengbo Kang, Leonardo Venturoso"
-    },
-    {
-      "title": "Carbon naturally darkens as it browns",
-      "summary": "Light-absorbing carbon materials (LAC) are major components of fires, soils, atmospheric haze, lakes, and oceans. Their light absorption can heat the atmosphere, melt snow, and be\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35289v1",
-      "authors": "Timothy A. Sipkens, Rym Mehri, Joel C. Corbin"
-    },
-    {
-      "title": "Imaging the Interplay of Kinetic and Superexchange Magnetism in the $t$-$t'$ Hubbard Model",
-      "summary": "In the square-lattice Fermi-Hubbard model, diagonal tunneling $t'$ breaks particle-hole symmetry and can change the balance between antiferromagnetism, stripes, and superconductiv\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33146v1",
-      "authors": "Liyang Qiu, Robin Groth, Luca Muscarella"
-    },
-    {
-      "title": "Coherent out-of-light-cone excitations in a subwavelength atom array",
-      "summary": "The spontaneous emission of an isolated atom is fixed by its coupling to vacuum, but nearby atoms can modify it collectively through interference. Ordered two-dimensional arrays w\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35486v1",
-      "authors": "Daniel Adler, David Gr\u00f6ters, Suchita Agrawal"
-    },
-    {
-      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
-      "summary": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run,\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.26359v1",
-      "authors": "Ji\u0159\u00ed Kubal\u00edk, Erik Derner, Na\u010fa Fu\u010delov\u00e1"
-    },
-    {
-      "title": "Architecting water into silicon and silica",
-      "summary": "Biological materials derive a wide range of functions from a few abundant elements, often by integrating water as a working fluid into hierarchical architectures. Engineered mater\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35275v1",
-      "authors": "Manfred May, Philipp Timm, Maria Isabelle Maiwald"
-    },
-    {
-      "title": "Gate-free SU(2) twirling: rotating the classical input turns hardware noise in equivariant quantum circuits into depolarizing noise",
-      "summary": "Equivariant quantum circuits for three-dimensional data are built to respect rotations, but hardware noise singles out laboratory axes and breaks this symmetry, so a model trained\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33086v1",
-      "authors": "Zeyu Yang, Yu Xiao"
-    },
-    {
-      "title": "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",
-      "summary": "Independent atoms radiate isotropically at a fixed intrinsic rate. Making that emission faster, slower, or directional has long meant reshaping the surrounding electromagnetic env\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35481v1",
-      "authors": "Alec Douglas, Michal Szurek, Rui Jiang"
-    },
-    {
-      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
-      "summary": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.26114v1",
-      "authors": "Jin Cao, Wenkun He, Shixun Huang"
-    },
-    {
-      "title": "Space-Wave-to-Surface-Wave Coupling for Conformal Wave Transport: Part II - Physical Realization and Experimental Validation",
-      "summary": "A completely passive conformal metasurface capable of transporting an incident electromagnetic wave around the corner of a building is designed, fabricated, and experimentally val\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35251v1",
-      "authors": "Shaofan Xu, Jordan Budhu, Kelvin J. Nicholson"
-    },
-    {
-      "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
-      "summary": "Layered nickelates have emerged as a family of high temperature superconductors following the discovery of superconductivity in thin films of infinite-layer nickelates with square\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.33008v1",
-      "authors": "Lingzhen Wang, Di Peng, Yunong Wang"
-    },
-    {
-      "title": "Quantum capacity of qubit channels in Gaussian-land",
-      "summary": "This paper is concerned with quantum capacity for qubit channels, focusing on whether the capacity is positive or zero. We provide a simple criterion for positive quantum capacity\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35474v1",
-      "authors": "Rabsan Galib Ahmed, Sujeet Bhalerao, Sungjai Lee"
-    },
-    {
-      "title": "Turning a disability into an advantage: Zero-effort glycemic authentication for individuals with diabetes",
-      "summary": "Most research in computer security for people with disabilities focuses on accessibility, making sure that they have the same access to computer systems as people without disabili\u2026",
-      "source": "Tribology",
-      "date": "2026-12-16",
-      "link": "https://arxiv.org/abs/2612.25819v1",
-      "authors": "Hari Venugopalan, Jun Min Kim, Thomas Screven"
-    },
-    {
-      "title": "Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure",
-      "summary": "Machine-learning potentials for zeolites are usually trained by enumerating many frameworks near ambient pressure, so that the compressibility of each framework has to be inferred\u2026",
-      "source": "Materials science",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35239v1",
-      "authors": "Antonio Rivas-Blanco, F\u00e1tima Ru\u00edz-Ceballos, A. Rabdel Ru\u00edz-Salvador"
-    },
-    {
-      "title": "Fluctuation-Stabilized Pair-Density Wave and Lifshitz transition of Bogoliubov Fermi surface in a Nematic d-Wave Superconductor",
-      "summary": "Pair-density waves (PDW) are usually associated with strong correlations or explicit time-reversal symmetry breaking, and their relation to electronic nematicity remains unsettled\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.32996v1",
-      "authors": "Amrutha N Madhusuthanan, Madhuparna Karmakar"
-    },
-    {
-      "title": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
-      "summary": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards scalable fault-tolerant quantum computation,\u2026",
-      "source": "Quantum",
-      "date": "2026-12-21",
-      "link": "https://arxiv.org/abs/2612.35472v1",
-      "authors": "Surabhi Luthra, Tenzan Araki, Armands Strikis"
-    },
-    {
-      "title": "fix substrate: any periodic or quasiperiodic landscape for particles in LAMMPS",
-      "summary": "Friction, epitaxy and colloidal physics often involve a layer of particles on a rigid periodic or quasiperiodic substrate, which acts as a two-dimensional one-body potential $V(x,\u2026",
-      "source": "Tribology",
-      "date": "2026-12-15",
-      "link": "https://arxiv.org/abs/2612.25618v1",
-      "authors": "Andrea Silva"
-    },
-    {
-      "title": "Normal incidence Helical blockade and helicity-selective Andreev reflection in Kramers-Weyl semimetal--superconductor junctions",
-      "summary": "Andreev reflection in magnetic Weyl semimetals can be suppressed by an internode chirality blockade, where pairing connects distinct nodes and each Fermi pocket carries a single s\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.32828v1",
-      "authors": "Yan Qiu, Yingyi Huang, Jiebin Peng"
-    },
-    {
-      "title": "Multi-Fidelity Fluid-Thermal-Structural Assessment of Heat-Pipe-Cooled Hypersonic Leading Edges",
-      "summary": "Hypersonic leading edges experience severe localized aeroheating, inducing large thermal gradients, elevated thermomechanical stresses, and potential loss of structural integrity.\u2026",
-      "source": "Tribology",
-      "date": "2026-12-15",
-      "link": "https://arxiv.org/abs/2612.25412v1",
-      "authors": "Nishchal Poudel, Kourosh Shoele"
-    },
-    {
-      "title": "Unified Picture of Gate Errors from Qubit-Defect Interactions",
-      "summary": "We present a comprehensive quantitative analysis of the impact of parasitic two-level-system (TLS) defects on gate performance in superconducting quantum computers. Using time-dep\u2026",
-      "source": "Superconductivity",
-      "date": "2026-12-20",
-      "link": "https://arxiv.org/abs/2612.32813v1",
-      "authors": "Moein Malekakhlagh, Jerry Tersoff"
-    },
-    {
-      "title": "GPU Multigrid Preconditioning for Mixed Variational FEM with Frictional Contact",
-      "summary": "We present MixedMG, a GPU multigrid preconditioner for Mixed-Stretch FEM with frictional contact. At each Newton iteration, we locally eliminate the stretch variables and Lagrange\u2026",
-      "source": "Tribology",
-      "date": "2026-12-15",
-      "link": "https://arxiv.org/abs/2612.25334v1",
-      "authors": "Sirui Liang, Yunuo Chen, Yin Yang"
     }
   ],
   "errors": [],
@@ -1570,5 +1514,5 @@
     "Materials science": 50
   },
   "sourceTotal": 4,
-  "itemTotal": 195
+  "itemTotal": 188
 }
